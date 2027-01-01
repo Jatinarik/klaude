@@ -3,6 +3,8 @@ name = "klaude"
 version = "0.1.0"
 description = "RAG evaluation harness for hereditary genetic disease Q&A: hallucination, grounding, citation and failure analysis."
 readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
 requires-python = ">=3.12"
 dependencies = [
     "pydantic>=2.7",
