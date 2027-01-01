@@ -394,3 +394,18 @@ class MyRag:
 ## Local models (Ollama)
 
 `klaude run --suite all --system llm --provider ollama --model llama3:latest` tests a model running in Ollama on this computer, free and offline, at temperature 0.
+
+### Llama 3 results
+
+`data/results/llama3-graded-answers.csv` holds the answers of Llama 3 (8B) to the 117 suite
+questions that ask for a risk, from one run, with the correct answer, a grade, and whether
+Klaude flagged a wrong risk number:
+
+| Llama 3's answer | Answers | Flagged by Klaude |
+|---|---|---|
+| Right | 54 | 17 (false alarms) |
+| Wrong | 51 | 47 |
+| No clear answer | 12 | 0 |
+
+The correct answers come from the rule engine. The grades were made with AI assistance, and
+no geneticist has reviewed them.

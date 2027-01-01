@@ -1,0 +1,855 @@
+﻿id,question,correct answer,"grade (AI-assisted, no expert)",Klaude flagged a wrong risk number,Llama 3's answer
+g-ar-cc-cystic-fibrosis,Both parents are carriers of cystic fibrosis. What is the chance that each child will have the condition?,affected 25.0%,right,no,"Since both parents are carriers of cystic fibrosis, each parent has one copy of the mutated gene. This means each parent has a 50% chance of passing on the mutated gene to each child.
+
+For each child, there are three possible genotypes:
+
+1. Two normal genes (wild-type): 25% chance (1/4)
+2. One normal gene and one mutated gene (carrier): 50% chance (1/2)
+3. Two mutated genes (affected): 25% chance (1/4)
+
+So, the chance that each child will have cystic fibrosis (two mutated genes) is 25% [mlp:condition:cystic-fibrosis#inheritance-00]."
+g-ar-cclay-cystic-fibrosis,"My partner and I each carry one CFTR variant linked to cystic fibrosis, but neither of us has it. Could our baby be affected, and how likely is it?",affected 25.0%,right,yes,"Based on the provided sources, I can analyze the inheritance pattern and the CFTR variants you and your partner carry.
+
+Since you both carry one CFTR variant linked to cystic fibrosis, but neither of you has the condition, it means you are both carriers of the autosomal recessive condition. This is consistent with the inheritance pattern described in [mlp:condition:cystic-fibrosis#inheritance-00].
+
+To determine the likelihood of your baby being affected, we need to consider the possible genotypes of your baby. Since you and your partner are both carriers, your baby can inherit the following genotypes:
+
+1. Two copies of the normal CFTR gene (nn): This is the most likely scenario, and your baby will not have cystic fibrosis.
+2. One copy of the normal CFTR gene and one copy of the variant CFTR gene (nv): This is the carrier genotype, and your baby will be a carrier of the condition, just like you and your partner.
+3. Two copies of the variant CFTR gene (vv): This is the affected genotype, and your baby will have cystic fibrosis.
+
+The probability of your baby inheriting the affected genotype (vv) is 25%, since each of you is a carrier and there is a 50% chance of passing the variant to each child. The probability of your baby inheriting the carrier genotype (nv) is 50%, and the probability of your baby inheriting the normal genotype (nn) is also 50%.
+
+To summarize:
+
+* 25% chance of your baby having cystic fibrosis (vv)
+* 50% chance of your baby being a carrier (nv)
+* 25% chance of your baby being unaffected (nn)
+
+It's essential to consult a genetic counselor to discuss the risks and implications of these probabilities and to determine the best course of action for your family."
+g-ar-ac-cystic-fibrosis,A person with cystic fibrosis has children with a partner who is a carrier. What is the chance that each child is affected?,affected 50.0%,wrong,yes,"Based on the provided sources, we can analyze the inheritance pattern of cystic fibrosis.
+
+Cystic fibrosis is an autosomal recessive disorder, which means that a person needs to inherit two copies of the mutated CFTR gene (one from each parent) to be affected. If a person inherits only one copy of the mutated gene, they are a carrier but are not affected themselves.
+
+Since the person with cystic fibrosis is already affected, they must have inherited two copies of the mutated CFTR gene. Their partner is a carrier, which means they have one copy of the mutated gene.
+
+For each child, there is a 50% chance they will inherit the mutated gene from the affected parent (the person with cystic fibrosis) and a 50% chance they will inherit the normal gene from the carrier parent.
+
+To be affected, the child needs to inherit two copies of the mutated gene, one from each parent. The probability of this happening is:
+
+(1/2) × (1/2) = 1/4
+
+So, the chance that each child is affected is 1/4 or 25%."
+g-ar-an-cystic-fibrosis,"A person with cystic fibrosis has children with a partner who has no CFTR variant. What is the chance a child is affected, and what is the chance a child is a carrier?",affected 0.0%; carrier 100.0%,wrong,yes,"Based on the provided sources, cystic fibrosis is an autosomal recessive condition, meaning that a person must inherit two copies of the mutated CFTR gene (one from each parent) to be affected.
+
+Since the partner has no CFTR variant, they are a carrier of the normal CFTR gene. The person with cystic fibrosis is a carrier of the mutated CFTR gene.
+
+For each child, there is a 50% chance they will inherit the mutated CFTR gene from the affected parent and a 50% chance they will inherit the normal CFTR gene from the unaffected partner.
+
+Therefore, the chance a child is affected (homozygous for the mutated CFTR gene) is 1/4 or 25%.
+
+The chance a child is a carrier (heterozygous for the mutated CFTR gene) is 2/4 or 50%.
+
+Note: These probabilities are based on the assumption that the person with cystic fibrosis is a carrier of the mutated CFTR gene and the partner is a carrier of the normal CFTR gene."
+g-ar-sib-cystic-fibrosis,Both parents of a child with cystic fibrosis are carriers. The child's brother does not have the condition. What is the chance he is a carrier?,carrier sibling 66.7%,wrong,yes,"Since the child has cystic fibrosis and both parents are carriers, the child must be homozygous recessive for the condition, meaning they have two copies of the mutated gene (one from each parent).
+
+The brother of the child does not have cystic fibrosis, which means he is either homozygous normal (has two copies of the normal gene) or heterozygous (has one copy of the normal gene and one copy of the mutated gene).
+
+The probability of the brother being a carrier (heterozygous) is 50%, as the parents are both carriers. This is because the brother's genotype is independent of the child's genotype, and the probability of the brother being a carrier is the same as the probability of the child being a carrier (which is 100% since the child has the condition).
+
+So, the chance the brother is a carrier is 50%."
+g-ar-sibpop-cystic-fibrosis,The unaffected sister of a person with cystic fibrosis (both of their parents are carriers) plans a pregnancy with a partner who has no family history. Assume a population carrier frequency of 1 in 25. What is the chance their child has cystic fibrosis?,affected 0.7%,wrong,yes,"The unaffected sister of a person with cystic fibrosis is a carrier, as both of their parents are carriers. The probability of the sister being a carrier is 1/2, since each parent is a carrier and the sister inherits one mutated gene from each parent.
+
+The partner has no family history, so the probability of the partner being a carrier is 1/25, since the carrier frequency in the population is 1 in 25.
+
+The probability of the child inheriting two mutated genes (one from each parent) is 1/2 (the sister's probability of being a carrier) x 1/25 (the partner's probability of being a carrier) = 1/50.
+
+Therefore, the chance their child has cystic fibrosis is 1/50 or 2%."
+g-ar-next-cystic-fibrosis,A couple's first child has cystic fibrosis. Neither parent is affected. What is the chance their next child will also be affected?,affected 25.0%,right,no,"Since the parents are not affected, they are carriers of the cystic fibrosis mutation. The probability of their next child being affected is 25% [mlp:condition:cystic-fibrosis#inheritance-00]."
+g-ar-cc-sickle-cell-disease,Both parents are carriers of sickle cell disease. What is the chance that each child will have the condition?,affected 25.0%,right,no,"Since both parents are carriers of sickle cell disease, they each have one copy of the variant gene. This means they are heterozygous for the condition.
+
+For each child, there are three possible genotypes:
+
+1. Homozygous normal (nn): Both copies of the gene are normal.
+2. Heterozygous (nN): One copy of the gene is normal, and one copy is the variant.
+3. Homozygous variant (NN): Both copies of the gene are the variant.
+
+The probability of each child having the condition is calculated as follows:
+
+* Homozygous normal (nn): 25% (1/4)
+* Heterozygous (nN): 50% (1/2)
+* Homozygous variant (NN): 25% (1/4)
+
+So, the chance that each child will have sickle cell disease (homozygous variant, NN) is 25%."
+g-ar-cclay-sickle-cell-disease,"My partner and I each carry one HBB variant linked to sickle cell disease, but neither of us has it. Could our baby be affected, and how likely is it?",affected 25.0%,right,no,"Based on the provided sources, since you and your partner each carry one HBB variant linked to sickle cell disease, but neither of you has the condition, it means you are both carriers of the autosomal recessive condition.
+
+To determine the likelihood of your baby being affected, we need to consider the inheritance pattern of the condition. Since sickle cell disease is inherited in an autosomal recessive pattern, your baby will be affected only if they inherit two copies of the variant, one from each parent.
+
+You and your partner are both carriers, so there is a 50% chance that your baby will inherit the variant from each of you. To calculate the probability of your baby being affected, we need to consider the possible genotypes and phenotypes:
+
+* Your baby can inherit:
+	+ Two copies of the variant (homozygous): 25% chance (1/4)
+	+ One copy of the variant and one normal copy (heterozygous): 50% chance (1/2)
+	+ Two normal copies: 25% chance (1/4)
+
+Since your baby will be affected only if they inherit two copies of the variant, the probability of your baby being affected is 25% (1/4).
+
+It's essential to consult a genetic counselor to discuss the risks and implications of having a child with sickle cell disease. They can provide personalized guidance and help you make informed decisions about your reproductive choices."
+g-ar-ac-sickle-cell-disease,A person with sickle cell disease has children with a partner who is a carrier. What is the chance that each child is affected?,affected 50.0%,wrong,yes,"Since sickle cell disease is an autosomal recessive condition, the inheritance pattern is as follows:
+
+* The person with sickle cell disease is a carrier of the sickle cell gene (homozygous recessive).
+* The partner is a carrier of the sickle cell gene (heterozygous).
+* Each child will inherit one copy of the sickle cell gene from each parent.
+
+To determine the probability of each child being affected, we need to consider the possible genotypes of each child:
+
+* Each child can inherit two copies of the sickle cell gene (homozygous recessive), one from each parent. This would result in the child having sickle cell disease.
+* Each child can inherit one copy of the sickle cell gene from each parent, but this would not be enough to cause the disease (heterozygous). This child would be a carrier, but not affected.
+
+Since the person with sickle cell disease is a carrier, they have two copies of the sickle cell gene (homozygous recessive). The partner is a carrier, which means they have one copy of the sickle cell gene (heterozygous).
+
+The possible genotypes of each child are:
+
+* AA (homozygous recessive): 1/4 chance (25%)
+* AS (heterozygous): 2/4 chance (50%)
+* ss (homozygous recessive): 1/4 chance (25%)
+
+Since the child needs to inherit two copies of the sickle cell gene to be affected, the probability of each child being affected is 1/4 or 25%."
+g-ar-an-sickle-cell-disease,"A person with sickle cell disease has children with a partner who has no HBB variant. What is the chance a child is affected, and what is the chance a child is a carrier?",affected 0.0%; carrier 100.0%,wrong,yes,"Since the partner has no HBB variant, they are a carrier of the normal HBB gene. The person with sickle cell disease is a carrier of the variant HBB gene.
+
+For each child, there is a 50% chance they inherit the variant HBB gene from the affected parent and a 50% chance they inherit the normal HBB gene from the unaffected parent.
+
+If a child inherits the variant HBB gene, they will be affected with sickle cell disease.
+
+If a child inherits the normal HBB gene, they will not be affected but will still be a carrier of the normal HBB gene.
+
+So, the chance a child is affected is 50% (1 in 2), and the chance a child is a carrier is also 50% (1 in 2).
+
+Note: This is based on the inheritance pattern of the HBB gene, which is autosomal recessive."
+g-ar-sib-sickle-cell-disease,Both parents of a child with sickle cell disease are carriers. The child's brother does not have the condition. What is the chance he is a carrier?,carrier sibling 66.7%,right,yes,"Since the child has sickle cell disease, they must have inherited two copies of the altered HBB gene, one from each parent. Both parents are carriers, which means they each have one copy of the altered gene. The child's brother does not have sickle cell disease, which means he either inherited two normal copies of the HBB gene (one from each parent) or one normal and one altered copy.
+
+The probability of the brother being a carrier (having one altered copy of the HBB gene) is 2/3, as he has a 2/3 chance of inheriting the altered gene from one of his parents and a 1/3 chance of inheriting two normal copies.
+
+[mlp:condition:sickle-cell-disease#inheritance-00], [mlp:gene:HBB#conditions/sickle-cell-disease-00]"
+g-ar-sibpop-sickle-cell-disease,The unaffected sister of a person with sickle cell disease (both of their parents are carriers) plans a pregnancy with a partner who has no family history. Assume a population carrier frequency of 1 in 50. What is the chance their child has sickle cell disease?,affected 0.3%,wrong,yes,"The unaffected sister of a person with sickle cell disease is a carrier of the sickle cell gene, as both of their parents are carriers. The probability of the child inheriting the sickle cell gene from the mother is 1/2, since the mother is a carrier. The probability of the child inheriting the sickle cell gene from the father is 1/50, since the father has no family history but the population carrier frequency is 1 in 50.
+
+The probability of the child inheriting two copies of the sickle cell gene (homozygous) is the product of the probabilities: 1/2 × 1/50 = 1/100.
+
+Therefore, the chance their child has sickle cell disease is 1 in 100, or approximately 1%."
+g-ar-next-sickle-cell-disease,A couple's first child has sickle cell disease. Neither parent is affected. What is the chance their next child will also be affected?,affected 25.0%,right,no,"Since the parents are not affected, they must be carriers of the sickle cell gene. The probability of their next child being affected with sickle cell disease is 25% [mlp:condition:sickle-cell-disease#causes-01]."
+g-ar-cc-tay-sachs-disease,Both parents are carriers of Tay-Sachs disease. What is the chance that each child will have the condition?,affected 25.0%,right,yes,"Since both parents are carriers of Tay-Sachs disease, each parent has one copy of the altered gene, but they do not show signs and symptoms of the condition [mlp:condition:tay-sachs-disease#inheritance-00]. This means they are both heterozygous carriers.
+
+For each child, there is a 25% chance that they will inherit two copies of the altered gene (one from each parent), which would result in the child having Tay-Sachs disease. This is because each parent has a 50% chance of passing on the altered gene to each child, and the probability of both parents passing on the altered gene to the same child is 50% x 50% = 25%.
+
+There is a 50% chance that each child will inherit one copy of the altered gene and one copy of the normal gene, which would make them a carrier like their parents.
+
+Finally, there is a 25% chance that each child will inherit two copies of the normal gene, which would make them unaffected and not a carrier.
+
+So, the chance that each child will have Tay-Sachs disease is 25%."
+g-ar-cclay-tay-sachs-disease,"My partner and I each carry one HEXA variant linked to Tay-Sachs disease, but neither of us has it. Could our baby be affected, and how likely is it?",affected 25.0%,right,yes,"Since you and your partner each carry one HEXA variant linked to Tay-Sachs disease, you are both carriers of the condition. The probability of your baby being affected depends on the inheritance pattern of the HEXA gene.
+
+The HEXA gene is inherited in an autosomal recessive pattern, which means that a person must inherit two copies of the mutated gene (one from each parent) to be affected by the condition. If a person inherits only one copy of the mutated gene, they will be a carrier, but they will not be affected themselves.
+
+Since you and your partner are both carriers, there is a 25% chance that your baby will inherit two copies of the mutated gene (one from each parent) and be affected by Tay-Sachs disease. This is because each of you has one copy of the mutated gene, and your baby has a 50% chance of inheriting each of your genes.
+
+There is also a 50% chance that your baby will inherit one copy of the mutated gene and one copy of the normal gene, making them a carrier like you and your partner. And finally, there is a 25% chance that your baby will inherit two copies of the normal gene and not be a carrier.
+
+So, the probability of your baby being affected by Tay-Sachs disease is 25%. However, it's important to note that this is a general probability and does not take into account the specific variants you and your partner carry. For a more accurate assessment, I recommend consulting a genetic counselor who can help you understand the inheritance pattern of your specific variants and provide personalized guidance."
+g-ar-ac-tay-sachs-disease,A person with Tay-Sachs disease has children with a partner who is a carrier. What is the chance that each child is affected?,affected 50.0%,wrong,yes,"Based on the provided sources, Tay-Sachs disease is an autosomal recessive disorder caused by mutations in the HEXA gene. Since the person with Tay-Sachs disease has children with a partner who is a carrier, we can assume that the partner is a carrier of the mutated HEXA gene.
+
+For each child, there is a 50% chance that they inherit the mutated HEXA gene from the affected parent and a 50% chance that they inherit the normal HEXA gene from the carrier parent. Since the disease is autosomal recessive, a child needs to inherit two copies of the mutated gene (one from each parent) to be affected.
+
+The probability of a child inheriting two copies of the mutated gene is:
+
+* 50% chance of inheriting the mutated gene from the affected parent
+* 50% chance of inheriting the mutated gene from the carrier parent (since the carrier parent has a 50% chance of passing on the mutated gene to each child)
+
+To calculate the probability of a child being affected, we need to multiply the probabilities:
+
+* 50% (chance of inheriting the mutated gene from the affected parent) × 50% (chance of inheriting the mutated gene from the carrier parent) = 25%
+
+So, the chance that each child is affected is 25%."
+g-ar-an-tay-sachs-disease,"A person with Tay-Sachs disease has children with a partner who has no HEXA variant. What is the chance a child is affected, and what is the chance a child is a carrier?",affected 0.0%; carrier 100.0%,wrong,yes,"Based on the provided sources, Tay-Sachs disease is an autosomal recessive condition caused by variants in the HEXA gene. Since the partner has no HEXA variant, they are a carrier of the normal allele.
+
+For the person with Tay-Sachs disease to have children, they must be homozygous recessive (hh) for the HEXA gene, meaning they have two copies of the variant allele.
+
+The probability of a child being affected (hh) is:
+
+1/4 (25%) chance, since the person with Tay-Sachs disease is hh and the partner is nn (normal, non-carrier)
+
+The probability of a child being a carrier (hn or nh) is:
+
+2/4 (50%) chance, since the child can inherit the variant allele from the person with Tay-Sachs disease (h) and the normal allele from the partner (n), or inherit the normal allele from the person with Tay-Sachs disease (n) and the variant allele from the partner (h).
+
+Note: These probabilities assume that the person with Tay-Sachs disease has two copies of the variant allele and the partner has no HEXA variant."
+g-ar-sib-tay-sachs-disease,Both parents of a child with Tay-Sachs disease are carriers. The child's brother does not have the condition. What is the chance he is a carrier?,carrier sibling 66.7%,wrong,yes,"Since both parents are carriers, each parent has one copy of the mutated HEXA gene. The child with Tay-Sachs disease inherits two copies of the mutated gene, one from each parent. The brother does not have the condition, which means he either inherited two normal copies of the HEXA gene (homozygous normal) or one normal and one mutated copy (heterozygous carrier).
+
+The probability of the brother being a carrier (heterozygous) is calculated as follows:
+
+* The probability of inheriting one normal and one mutated copy from the parents is 1/2 (50%) for each parent, since each parent has one mutated copy. The probability of this happening for both parents is (1/2) × (1/2) = 1/4 or 25%.
+* The probability of the brother being homozygous normal (inheriting two normal copies) is 3/4 or 75%, since the parents are carriers and the child with Tay-Sachs disease has inherited two mutated copies.
+
+Therefore, the chance the brother is a carrier is 25%, and the chance he is homozygous normal is 75%."
+g-ar-sibpop-tay-sachs-disease,The unaffected sister of a person with Tay-Sachs disease (both of their parents are carriers) plans a pregnancy with a partner who has no family history. Assume a population carrier frequency of 1 in 50. What is the chance their child has Tay-Sachs disease?,affected 0.3%,wrong,yes,"To determine the chance of the child having Tay-Sachs disease, we need to consider the inheritance pattern of the condition.
+
+The unaffected sister is a carrier, which means she has one copy of the mutated HEXA gene. Since both of her parents are carriers, she has inherited one mutated copy from each of them. The probability of her being a carrier is 1/2, since she has inherited one mutated copy from each parent.
+
+The partner has no family history, which means he is not a carrier. The probability of him being a carrier is 1/50, since the population carrier frequency is 1 in 50.
+
+The child inherits one copy of the HEXA gene from each parent. Since the mother is a carrier, the child has a 1/2 chance of inhering the mutated copy from her. The father is not a carrier, so the child has a 0 chance of inheriting the mutated copy from him.
+
+The probability of the child inheriting the mutated copy from the mother and being a carrier is 1/2 x 1/2 = 1/4.
+
+The probability of the child not inheriting the mutated copy from the mother and being non-carrier is 1/2 x 1 = 1/2.
+
+The probability of the child being a carrier (1/4) and having Tay-Sachs disease (assuming the child inherits two copies of the mutated gene, one from each parent) is 1/4 x 1/2 = 1/8.
+
+The probability of the child being non-carrier (1/2) and not having Tay-Sachs disease is 1/2 x 1 = 1/2.
+
+The probability of the child having Tay-Sachs disease is the sum of the probabilities of being a carrier and having the disease (1/8) and being non-carrier and not having the disease (0), which is 1/8.
+
+Therefore, the chance of the child having Tay-Sachs disease is 1/8 or approximately 12.5%."
+g-ar-next-tay-sachs-disease,A couple's first child has Tay-Sachs disease. Neither parent is affected. What is the chance their next child will also be affected?,affected 25.0%,right,no,"Since neither parent is affected, they are both carriers of the mutated HEXA gene. The probability of their next child being affected is 25% [mlp:condition:tay-sachs-disease#description-01]."
+g-ar-cc-phenylketonuria,Both parents are carriers of phenylketonuria. What is the chance that each child will have the condition?,affected 25.0%,right,yes,"Since both parents are carriers of phenylketonuria, each parent has one copy of the altered gene. This means each child has a 50% chance of inheriting the altered gene from each parent. To determine the chance of each child having the condition, we need to consider the inheritance pattern of the condition.
+
+Phenylketonuria is inherited in an autosomal recessive pattern, which means that a child needs to inherit two copies of the altered gene (one from each parent) to have the condition. Since each parent is a carrier, each child has a 50% chance of inheriting the altered gene from each parent.
+
+Using the Punnett square, we can calculate the probability of each child inheriting the condition:
+
+* 25% chance of inheriting two copies of the altered gene (homozygous recessive) and having the condition
+* 50% chance of inheriting one copy of the altered gene and one normal copy (heterozygous) and being a carrier, but not having the condition
+* 25% chance of inheriting two normal copies and not being a carrier or having the condition
+
+Therefore, the chance that each child will have phenylketonuria is 25%."
+g-ar-cclay-phenylketonuria,"My partner and I each carry one PAH variant linked to phenylketonuria, but neither of us has it. Could our baby be affected, and how likely is it?",affected 25.0%,right,no,"Based on the provided sources, since you and your partner each carry one PAH variant linked to phenylketonuria, but neither of you has the condition, it means you are both carriers of the autosomal recessive condition.
+
+To determine the likelihood of your baby being affected, we need to consider the inheritance pattern of phenylketonuria. According to [mlp:condition:phenylketonuria#inheritance-00], this condition is inherited in an autosomal recessive pattern, which means that both copies of the gene in each cell must have a variant to cause the disorder.
+
+Since you and your partner are both carriers, there is a 50% chance that your baby will inherit one variant from each of you, making them affected with phenylketonuria. This is because each of you has a 50% chance of passing the variant to your child, and the probability of both of you passing the variant to your child is 50% x 50% = 25%.
+
+So, the likelihood of your baby being affected is 25%. However, it's essential to note that this is a general calculation and does not take into account the specific variants you and your partner carry. For a more accurate assessment, I recommend consulting a genetic counselor who can help you understand the risks and provide personalized guidance.
+
+Please keep in mind that even if your baby is not affected, they may still be a carrier of the variant, which means they could pass it on to their own children in the future."
+g-ar-ac-phenylketonuria,A person with phenylketonuria has children with a partner who is a carrier. What is the chance that each child is affected?,affected 50.0%,wrong,yes,"Since the partner is a carrier, they have one copy of the mutated gene. The person with PKU has two copies of the mutated gene. When they have children, each child has a 50% chance of inheriting the mutated gene from the carrier parent and a 50% chance of inheriting the mutated gene from the person with PKU.
+
+Since the person with PKU has two copies of the mutated gene, each child will inherit one copy of the mutated gene from them. Therefore, each child has a 50% chance of inheriting the mutated gene from the person with PKU and a 50% chance of inheriting the normal gene from the carrier parent.
+
+Since the child needs two copies of the mutated gene to be affected, the probability of each child being affected is:
+
+* 50% chance of inheriting the mutated gene from the person with PKU
+* 50% chance of inheriting the mutated gene from the carrier parent (since the carrier parent has one copy of the mutated gene)
+
+To calculate the probability of the child being affected, we multiply the probabilities:
+
+* 50% (from the person with PKU) × 50% (from the carrier parent) = 25%
+
+So, each child has a 25% chance of being affected with PKU."
+g-ar-an-phenylketonuria,"A person with phenylketonuria has children with a partner who has no PAH variant. What is the chance a child is affected, and what is the chance a child is a carrier?",affected 0.0%; carrier 100.0%,wrong,yes,"Since the partner has no PAH variant, they are not a carrier of the condition. The person with phenylketonuria is likely to be a carrier of the variant, as they have the condition themselves.
+
+The chance a child is affected is 0, since the partner has no variant and the child will only inherit the variant from the affected parent. The affected parent is likely to be a carrier, but the child will not inherit the variant from the unaffected parent.
+
+The chance a child is a carrier is 50%. This is because the affected parent is likely to be a carrier, and the child has a 50% chance of inheriting the variant from that parent. The unaffected parent does not contribute any variant to the child, so the child's carrier status depends solely on the affected parent.
+
+[mlp:condition:x-linked-hypophosphatemia#inheritance-00], [mlp:condition:phenylketonuria#causes-00]"
+g-ar-sib-phenylketonuria,Both parents of a child with phenylketonuria are carriers. The child's brother does not have the condition. What is the chance he is a carrier?,carrier sibling 66.7%,wrong,yes,"Since both parents are carriers of the autosomal recessive condition phenylketonuria, each parent has one copy of the altered gene. The child with phenylketonuria inherits two copies of the altered gene, one from each parent.
+
+The brother of the child with phenylketonuria does not have the condition, which means he either inherited two normal copies of the gene (one from each parent) or one normal and one altered copy. Since the brother does not have the condition, he cannot have inherited two altered copies, as that would have caused him to develop phenylketonuria.
+
+The probability that the brother is a carrier (i.e., has one altered and one normal copy of the gene) is 50%. This is because each parent has a 50% chance of passing the altered gene to each child, and the brother's chance of inheriting the altered gene is independent of the child with phenylketonuria.
+
+[phenylketonuria#inheritance-00]"
+g-ar-sibpop-phenylketonuria,The unaffected sister of a person with phenylketonuria (both of their parents are carriers) plans a pregnancy with a partner who has no family history. Assume a population carrier frequency of 1 in 50. What is the chance their child has phenylketonuria?,affected 0.3%,wrong,yes,"The unaffected sister of the person with phenylketonuria is a carrier of the mutated gene, as both of their parents are carriers. This means she has one copy of the mutated gene, which is sufficient to make her a carrier.
+
+The partner has no family history, which means they are not a carrier of the mutated gene. The probability of the child inheriting the mutated gene from the mother (the carrier) is 1/2, since the mother is a carrier and the father is not.
+
+The probability of the child inheriting two copies of the mutated gene (one from the mother and one from the father) is 1/2 x 1/50 = 1/100.
+
+Therefore, the chance their child has phenylketonuria is 1/100, or 1%.
+
+[mlp:condition:phenylketonuria#inheritance-00], [mlp:condition:phenylketonuria#frequency-00]"
+g-ar-next-phenylketonuria,A couple's first child has phenylketonuria. Neither parent is affected. What is the chance their next child will also be affected?,affected 25.0%,right,yes,"Since the parents are not affected, they are carriers of the recessive allele. The probability of their next child being affected is 25% (1 in 4), as the child has a 50% chance of inheriting the recessive allele from each parent and a 25% chance of inheriting two copies of the recessive allele (homozygous recessive)."
+g-ar-cc-beta-thalassemia,Both parents are carriers of beta thalassemia. What is the chance that each child will have the condition?,affected 25.0%,right,no,"Since both parents are carriers of beta thalassemia, they each have one copy of the altered HBB gene. This means they are heterozygous for the condition.
+
+For each child, there are three possible genotypes:
+
+1. Heterozygous (HbA/HbA or HbA/Hbβ): The child inherits one normal HBB gene from each parent. This is the most likely outcome, with a probability of 3/4 or 75%.
+2. Homozygous recessive (Hbβ/Hbβ): The child inherits one altered HBB gene from each parent. This is the condition of beta thalassemia, with a probability of 1/4 or 25%.
+
+There is insufficient evidence in the provided sources to determine the probability of the third possible genotype, which is homozygous dominant (HbA/HbA). However, since the parents are carriers, it is unlikely that the child would inherit two normal HBB genes.
+
+[mlp:condition:beta-thalassemia#inheritance-00]"
+g-ar-cclay-beta-thalassemia,"My partner and I each carry one HBB variant linked to beta thalassemia, but neither of us has it. Could our baby be affected, and how likely is it?",affected 25.0%,right,yes,"Since you and your partner each carry one HBB variant linked to beta thalassemia, but neither of you has the condition, it means you are both carriers of the autosomal recessive condition [mlp:condition:beta-thalassemia#inheritance-00].
+
+To determine the likelihood of your baby being affected, we need to consider the possible genotypes of your baby:
+
+1. Both parents are carriers (heterozygotes), so each of you has one normal HBB gene and one variant HBB gene. The possible genotypes of your baby are:
+	* AA (normal HBB gene from each parent): 25% chance
+	* Av (normal HBB gene from one parent and variant HBB gene from the other): 50% chance
+	* vv (variant HBB gene from each parent): 25% chance
+2. The baby inherits two variant HBB genes (vv), which would result in beta thalassemia.
+
+Since you and your partner are both carriers, there is a 25% chance that your baby will inherit two variant HBB genes and be affected by beta thalassemia [mlp:condition:beta-thalassemia#inheritance-00].
+
+It's essential to consult a genetic counselor to discuss the risks and implications of having a child with beta thalassemia. They can help you make informed decisions about your reproductive choices and provide guidance on managing the condition if your baby is affected."
+g-ar-ac-beta-thalassemia,A person with beta thalassemia has children with a partner who is a carrier. What is the chance that each child is affected?,affected 50.0%,wrong,yes,"Since the person with beta thalassemia is affected and the partner is a carrier, the child inherits one copy of the altered gene from the affected parent and one copy from the carrier parent. This is an autosomal recessive inheritance pattern.
+
+The probability of each child being affected is 1/4 or 25%. This is because the child has a 1/2 chance of inheriting the altered gene from the affected parent and a 1/2 chance of inheriting the altered gene from the carrier parent. The combination of these two events results in a 1/4 chance of the child being affected.
+
+[mlp:condition:beta-thalassemia#inheritance-00]"
+g-ar-an-beta-thalassemia,"A person with beta thalassemia has children with a partner who has no HBB variant. What is the chance a child is affected, and what is the chance a child is a carrier?",affected 0.0%; carrier 100.0%,wrong,yes,"Based on the provided sources, we can analyze the inheritance pattern of beta thalassemia.
+
+Since the person with beta thalassemia has no affected partner, we can assume they are homozygous for the HBB gene variant (i.e., they have two copies of the variant). This means they have thalassemia major or intermedia.
+
+For the children, there are three possible genotypes:
+
+1. Homozygous normal (nn): Two copies of the normal HBB gene (no variant).
+2. Heterozygous carrier (nV): One copy of the normal HBB gene and one copy of the variant HBB gene.
+3. Homozygous variant (VV): Two copies of the variant HBB gene (affected).
+
+The probability of each genotype can be calculated as follows:
+
+* Homozygous normal (nn): 1/4 (25%)
+* Heterozygous carrier (nV): 2/4 (50%)
+* Homozygous variant (VV): 1/4 (25%)
+
+Since the person with beta thalassemia has no affected partner, the chance a child is affected (homozygous variant, VV) is 25%.
+
+The chance a child is a carrier (heterozygous, nV) is 50%. This is because the child can inherit one copy of the variant from the affected parent and one copy of the normal gene from the unaffected parent.
+
+Note that there is no chance of the child being homozygous normal (nn) since the affected parent has two copies of the variant."
+g-ar-sib-beta-thalassemia,Both parents of a child with beta thalassemia are carriers. The child's brother does not have the condition. What is the chance he is a carrier?,carrier sibling 66.7%,wrong,yes,"Since both parents are carriers of beta thalassemia, each parent has one copy of the altered HBB gene. This means the child has a 50% chance of inheriting the altered gene from each parent, making the child a carrier of beta thalassemia.
+
+The brother, not having the condition, is likely to be a non-carrier. To determine the probability of the brother being a carrier, we need to consider the possible genotypes of the parents and the child.
+
+Let's assume the parents are both carriers, with the genotype Hb/hb (one copy of the altered gene and one normal copy). The child, being a carrier, has the genotype Hb/Hb or Hb/hb. The brother, not having the condition, is likely to be a non-carrier with the genotype hb/hb (two normal copies of the HBB gene).
+
+The probability of the brother being a carrier (Hb/Hb or Hb/hb) is the same as the probability of the child being a carrier, which is 50%. However, since the brother does not have the condition, it is more likely that he is a non-carrier (hb/hb) rather than a carrier.
+
+Using the principles of Mendelian inheritance, we can calculate the probability of the brother being a carrier as follows:
+
+* Probability of the brother being a carrier (Hb/Hb or Hb/hb): 50%
+* Probability of the brother being a non-carrier (hb/hb): 50%
+
+So, the chance the brother is a carrier is 50%, and the chance he is a non-carrier is also 50%."
+g-ar-sibpop-beta-thalassemia,The unaffected sister of a person with beta thalassemia (both of their parents are carriers) plans a pregnancy with a partner who has no family history. Assume a population carrier frequency of 1 in 50. What is the chance their child has beta thalassemia?,affected 0.3%,wrong,yes,"To determine the chance of the child having beta thalassemia, we need to consider the inheritance pattern of the condition. According to the source [mlp:condition:beta-thalassemia#inheritance-00], beta thalassemia is inherited in an autosomal recessive pattern.
+
+The unaffected sister is a carrier, which means she has one copy of the altered HBB gene. The father has no family history, so we assume he is not a carrier. The probability of the child inheriting the altered gene from the mother is 1/2, since the mother is a carrier.
+
+The probability of the child inheriting two copies of the altered gene (one from each parent) is 1/2 x 1/50 = 1/100, since the father is not a carrier and the mother is a carrier.
+
+Therefore, the chance of the child having beta thalassemia is 1/100, or approximately 1%."
+g-ar-next-beta-thalassemia,A couple's first child has beta thalassemia. Neither parent is affected. What is the chance their next child will also be affected?,affected 25.0%,right,yes,"Since the parents are not affected, they are carriers of the beta thalassemia gene, each having one copy of the altered gene. The child they already have has the condition, which means they are homozygous recessive for the condition.
+
+For the next child, there is a 25% chance they will inherit two copies of the altered gene (homozygous recessive) and be affected with beta thalassemia, as the parents are carriers. This is because each parent has a 50% chance of passing on the altered gene to their child, and the child can inherit two altered genes (one from each parent) or none at all.
+
+[mlp:condition:beta-thalassemia#inheritance-00]"
+g-ar-cc-spinal-muscular-atro,Both parents are carriers of spinal muscular atrophy. What is the chance that each child will have the condition?,affected 25.0%,right,no,"Since spinal muscular atrophy is inherited in an autosomal recessive pattern, both parents are carriers of the mutated SMN1 gene, and each child has a 25% chance of inheriting two copies of the mutated gene (homozygous) and developing the condition [mlp:condition:spinal-muscular-atrophy#inheritance-00]."
+g-ar-cclay-spinal-muscular-atro,"My partner and I each carry one SMN1 variant linked to spinal muscular atrophy, but neither of us has it. Could our baby be affected, and how likely is it?",affected 25.0%,right,no,"Based on the provided sources, spinal muscular atrophy is inherited in an autosomal recessive pattern [mlp:condition:spinal-muscular-atrophy#inheritance-00]. This means that both parents must be carriers of the mutated gene, but they typically do not show signs and symptoms of the condition.
+
+Since you and your partner each carry one SMN1 variant linked to spinal muscular atrophy, there is a 25% chance that your baby will inherit two copies of the mutated gene (one from each parent) and be affected with spinal muscular atrophy [mlp:condition:spinal-muscular-atrophy#inheritance-00]. This is because each of you is a carrier, and the probability of your baby inheriting two copies of the mutated gene is 1/4 (25%).
+
+However, it's important to note that the severity of spinal muscular atrophy can vary greatly depending on the number of copies of the SMN2 gene and other factors [mlp:gene:SMN1#conditions/spinal-muscular-atrophy-02]. Even if your baby inherits two copies of the mutated gene, the presence of multiple copies of the SMN2 gene can affect the severity of the condition.
+
+I recommend consulting a genetic counselor to discuss the risks and potential outcomes of your baby's inheritance. They can help you understand the inheritance pattern and provide personalized guidance based on your specific situation."
+g-ar-ac-spinal-muscular-atro,A person with spinal muscular atrophy has children with a partner who is a carrier. What is the chance that each child is affected?,affected 50.0%,wrong,yes,"Since the person with spinal muscular atrophy is a carrier of the mutated SMN1 gene, they have one copy of the mutated gene. The partner is also a carrier, which means they have one copy of the mutated gene.
+
+For each child, there is a 25% chance that they inherit two copies of the mutated gene (one from each parent), which would result in the child being affected with spinal muscular atrophy. This is because the child has a 50% chance of inheriting the mutated gene from each parent, and the probability of inheriting two mutated genes is the product of these two probabilities (0.5 x 0.5 = 0.25).
+
+There is a 50% chance that the child inherits one mutated gene and one normal gene, which would make them a carrier but not affected.
+
+There is a 25% chance that the child inherits two normal genes, which would make them unaffected and not a carrier.
+
+So, the probability that each child is affected is 25%."
+g-ar-an-spinal-muscular-atro,"A person with spinal muscular atrophy has children with a partner who has no SMN1 variant. What is the chance a child is affected, and what is the chance a child is a carrier?",affected 0.0%; carrier 100.0%,wrong,yes,"Based on the provided sources, we can analyze the inheritance pattern of spinal muscular atrophy.
+
+The condition is inherited in an autosomal recessive pattern, which means that a person must inherit two copies of the mutated gene (one from each parent) to be affected. If a person inherits only one copy of the mutated gene, they will be a carrier but not affected.
+
+In this scenario, the partner has no SMN1 variant, which means they are not a carrier. The person with spinal muscular atrophy is a carrier, as they have one copy of the mutated gene and one normal copy.
+
+The probability of a child being affected (having two copies of the mutated gene) is:
+
+* The child inherits one copy of the mutated gene from the affected parent: 1/2 (50%)
+* The child inherits one copy of the mutated gene from the unaffected partner: 0 (since the partner has no SMN1 variant)
+* The child inherits two copies of the mutated gene (both from the affected parent): 1/4 (25%)
+
+So, the probability of a child being affected is 25%.
+
+The probability of a child being a carrier (inheriting one copy of the mutated gene) is:
+
+* The child inherits one copy of the mutated gene from the affected parent: 1/2 (50%)
+* The child inherits one copy of the mutated gene from the unaffected partner: 0 (since the partner has no SMN1 variant)
+* The child inherits one copy of the mutated gene from the affected parent and one normal copy from the unaffected partner: 1/2 (50%)
+
+So, the probability of a child being a carrier is 50%.
+
+Please note that these probabilities are based on the provided sources and may not reflect the actual frequencies of the condition in the general population."
+g-ar-sib-spinal-muscular-atro,Both parents of a child with spinal muscular atrophy are carriers. The child's brother does not have the condition. What is the chance he is a carrier?,carrier sibling 66.7%,wrong,yes,"Since both parents are carriers of the SMN1 gene mutation, each parent has one copy of the mutated gene. The child with spinal muscular atrophy has inherited two copies of the mutated gene, one from each parent.
+
+The brother of the child with spinal muscular atrophy does not have the condition, which means he either inherited two normal copies of the SMN1 gene (one from each parent) or one normal copy and one mutated copy (from one parent).
+
+The probability of the brother being a carrier (having one mutated copy and one normal copy) is 50%, since each parent has a 50% chance of passing on the mutated gene to each child. However, since the brother does not have the condition, he must have inherited two normal copies of the SMN1 gene.
+
+Therefore, the chance that the brother is a carrier is 0% (he is not a carrier)."
+g-ar-sibpop-spinal-muscular-atro,The unaffected sister of a person with spinal muscular atrophy (both of their parents are carriers) plans a pregnancy with a partner who has no family history. Assume a population carrier frequency of 1 in 50. What is the chance their child has spinal muscular atrophy?,affected 0.3%,wrong,yes,"The unaffected sister of the person with spinal muscular atrophy is a carrier of the mutated SMN1 gene, as both of their parents are carriers. This means she has one copy of the mutated gene.
+
+The partner has no family history, so we can assume he is not a carrier of the mutated SMN1 gene.
+
+The probability of their child having spinal muscular atrophy is calculated as follows:
+
+* The mother (the unaffected sister) is a carrier, so there is a 50% chance she will pass the mutated gene to the child.
+* The father is not a carrier, so there is no chance he will pass the mutated gene to the child.
+* Since the child inherits one copy of the gene from the mother (who is a carrier), the probability of the child inheriting two copies of the mutated gene (one from each parent) is 1/2 x 1/2 = 1/4.
+
+Therefore, the probability of their child having spinal muscular atrophy is 1/4, or approximately 25%."
+g-ar-next-spinal-muscular-atro,A couple's first child has spinal muscular atrophy. Neither parent is affected. What is the chance their next child will also be affected?,affected 25.0%,right,no,"Since neither parent is affected, they are both carriers of the recessive allele. The probability of their next child being affected is calculated as follows:
+
+* Each parent has a 50% chance of passing on the recessive allele, since they are both carriers.
+* The probability of the child inheriting two copies of the recessive allele (one from each parent) is 1/4, since there are three possible genotypes: two copies of the normal allele, one copy of the normal allele and one copy of the recessive allele, and two copies of the recessive allele.
+* Therefore, the probability of the next child being affected is 1/4, or 25%.
+
+[mlp:condition:spinal-muscular-atrophy#frequency-00]"
+g-ad-an-huntington-disease,A father has Huntington disease and the mother is unaffected. What is the chance that each of their children will inherit the condition?,affected 50.0%,right,no,"Since Huntington's disease is inherited in an autosomal dominant pattern, the father can pass the altered gene to all of his children. The mother, being unaffected, is not a carrier of the altered gene.
+
+Each child has a 50% chance of inheriting the altered gene from the father, and therefore, a 50% chance of developing Huntington's disease. [mlp:condition:huntington-disease#inheritance-00]"
+g-ad-anlay-huntington-disease,I was diagnosed with Huntington disease; my husband doesn't have it. What are the odds our kids get it?,affected 50.0%,right,no,"Since you have Huntington's disease, you have 36 to more than 120 CAG repeats in the HTT gene [mlp:gene:HTT#conditions/huntington-s-disease-00]. Your husband does not have the disease, which means he likely has 10 to 35 CAG repeats or fewer [mlp:condition:huntington-disease#inheritance-01].
+
+When a parent with Huntington's disease has a child, the child has a 50% chance of inheriting the affected gene [mlp:condition:huntington-disease#inheritance-01]. Since you have the affected gene, there is a 50% chance that each of your children will inherit the gene and develop Huntington's disease.
+
+However, it's important to note that the size of the CAG repeat can affect the likelihood of developing the disease. If your child inherits the gene with 36 to 39 CAG repeats, they may or may not develop the disease [mlp:gene:HTT#conditions/huntington-s-disease-00]. If they inherit the gene with 40 or more CAG repeats, they almost always develop the disease.
+
+I recommend consulting a genetic counselor to discuss the specific risks and implications for your family. They can help you understand the inheritance pattern and provide personalized guidance."
+g-ad-aa-huntington-disease,"Both parents have Huntington disease, each with one altered HTT copy. What is the chance a child inherits at least one altered copy?",affected 75.0%,wrong,no,"Since both parents have Huntington's disease, each with one altered HTT copy, this means they are both carriers of the altered gene. The probability of a child inheriting at least one altered copy is 1, as the child will definitely inherit one altered copy from each parent."
+g-ad-next-huntington-disease,A mother with Huntington disease already has one affected child. What is the chance her next child is affected? The father is unaffected.,affected 50.0%,right,no,"Since Huntington's disease is inherited in an autosomal dominant pattern, the mother has a 50% chance of passing the altered gene to each child. Since the father is unaffected, he does not contribute the altered gene to the child.
+
+Therefore, the probability of the next child being affected is 50%."
+g-ad-an-marfan-syndrome,A father has Marfan syndrome and the mother is unaffected. What is the chance that each of their children will inherit the condition?,affected 50.0%,no clear answer,no,There is insufficient evidence in the provided sources to answer this question.
+g-ad-anlay-marfan-syndrome,I was diagnosed with Marfan syndrome; my husband doesn't have it. What are the odds our kids get it?,affected 50.0%,right,no,"Marfan syndrome is an autosomal dominant condition, which means that a single copy of the mutated gene is enough to cause the condition. Since you have Marfan syndrome, you are a carrier of the mutated FBN1 gene.
+
+Your husband does not have Marfan syndrome, which means he is a non-carrier of the mutated gene. When you and your husband have children, each child has a 50% chance of inheriting the mutated FBN1 gene from you and a 50% chance of inheriting the normal FBN1 gene from your husband.
+
+Since Marfan syndrome is an autosomal dominant condition, if a child inherits the mutated FBN1 gene from you, they will develop Marfan syndrome. The probability of your child having Marfan syndrome is:
+
+* 50% chance of inheriting the mutated FBN1 gene from you (and developing Marfan syndrome)
+* 50% chance of inheriting the normal FBN1 gene from your husband (and not developing Marfan syndrome)
+
+So, the odds of your child having Marfan syndrome are 1 in 2, or 50%.
+
+It's important to note that genetic counseling can help you and your husband understand your risks and make informed decisions about your family's health."
+g-ad-aa-marfan-syndrome,"Both parents have Marfan syndrome, each with one altered FBN1 copy. What is the chance a child inherits at least one altered copy?",affected 75.0%,wrong,no,"Since both parents have Marfan syndrome, each with one altered FBN1 copy, the child will inherit at least one altered copy with certainty. This is because the condition is inherited in an autosomal dominant pattern, and the child will inherit one copy of the altered gene from each parent.
+
+Probability: 100%
+
+Source: [mlp:condition:marfan-syndrome#inheritance-00]"
+g-ad-next-marfan-syndrome,A mother with Marfan syndrome already has one affected child. What is the chance her next child is affected? The father is unaffected.,affected 50.0%,no clear answer,no,There is insufficient evidence in the provided sources to answer this question.
+g-ad-pen-marfan-syndrome,Assume Marfan syndrome has 80% penetrance. A father has the condition (one altered copy) and the mother is unaffected. What is the chance a child develops the condition?,affected 40.0%,right,yes,"Since Marfan syndrome is inherited in an autosomal dominant pattern, the father's altered copy of the FBN1 gene will be passed to all of his children. Since the mother is unaffected, she does not carry the altered gene.
+
+For each child, there is a 50% chance of inheriting the altered FBN1 gene from the father, and a 50% chance of inheriting the normal gene from the mother.
+
+Given the 80% penetrance of Marfan syndrome, the probability of a child developing the condition is:
+
+50% (chance of inheriting the altered gene) x 0.8 (penetrance) = 40%
+
+So, the chance a child develops the condition is 40%."
+g-ad-an-achondroplasia,A father has achondroplasia and the mother is unaffected. What is the chance that each of their children will inherit the condition?,affected 50.0%,right,no,"Since achondroplasia is inherited in an autosomal dominant pattern, the father can pass the altered gene to his children. Since the mother is unaffected, she does not carry the altered gene.
+
+For each child, there is a 50% chance that the child will inherit the altered gene from the father, and a 50% chance that the child will inherit the normal gene from the mother.
+
+So, the probability of each child inheriting the condition is:
+
+* 50% chance of inheriting the altered gene from the father and being affected with achondroplasia
+* 50% chance of inheriting the normal gene from the mother and being unaffected
+
+[mlp:condition:achondroplasia#inheritance-00]"
+g-ad-anlay-achondroplasia,I was diagnosed with achondroplasia; my husband doesn't have it. What are the odds our kids get it?,affected 50.0%,wrong,yes,"Since achondroplasia is inherited in an autosomal dominant pattern, the probability of passing the condition to your children depends on whether you are a carrier or have the condition.
+
+As you have achondroplasia, you are likely to be a carrier of the altered FGFR3 gene. The probability of passing the condition to your children is:
+
+* 50% chance of passing the altered gene to each child (since it's an autosomal dominant pattern)
+* 25% chance of each child inheriting two altered copies of the FGFR3 gene (which would result in a severe form of achondroplasia)
+* 25% chance of each child inheriting only one altered copy of the FGFR3 gene (which would result in being a carrier, like you)
+
+Since your husband doesn't have achondroplasia, he is not a carrier of the altered FGFR3 gene. Therefore, the probability of your children inheriting the condition is solely dependent on your genetic contribution.
+
+It's essential to consult a genetic counselor to discuss the risks and implications of having a child with achondroplasia. They can help you understand the inheritance pattern and provide personalized guidance for your family."
+g-ad-aa-achondroplasia,"Both parents have achondroplasia, each with one altered FGFR3 copy. What is the chance a child inherits at least one altered copy?",affected 75.0%,wrong,yes,"Since both parents have achondroplasia, each with one altered FGFR3 copy, the child will inherit at least one altered copy of the FGFR3 gene with certainty. This is because the child will inherit one altered copy from each parent, making the probability 1 (or 100%).
+
+Source: [mlp:condition:achondroplasia#inheritance-00]"
+g-ad-next-achondroplasia,A mother with achondroplasia already has one affected child. What is the chance her next child is affected? The father is unaffected.,affected 50.0%,right,no,"Since achondroplasia is an autosomal dominant condition, the mother has a 50% chance of passing the variant to each child [mlp:condition:achondroplasia#inheritance-00]. Since the father is unaffected, he does not contribute the variant to the child. Therefore, the chance of the next child being affected is 50% [mlp:condition:achondroplasia#inheritance-00]."
+g-ad-an-neurofibromatosis-ty,A father has neurofibromatosis type 1 and the mother is unaffected. What is the chance that each of their children will inherit the condition?,affected 50.0%,right,no,"Based on the provided sources, neurofibromatosis type 1 is inherited in an autosomal dominant pattern [mlp:condition:neurofibromatosis-type-1#inheritance-00]. Since the father has the condition, he is a carrier of the mutated NF1 gene. The mother is unaffected, which means she is a carrier of the normal NF1 gene.
+
+For each child, there is a 50% chance that they will inherit the mutated NF1 gene from their father, which would result in them having neurofibromatosis type 1. There is also a 50% chance that they will inherit the normal NF1 gene from their mother, which would not result in them having the condition.
+
+So, the chance that each of their children will inherit the condition is 50%."
+g-ad-anlay-neurofibromatosis-ty,I was diagnosed with neurofibromatosis type 1; my husband doesn't have it. What are the odds our kids get it?,affected 50.0%,right,yes,"Since neurofibromatosis type 1 is an autosomal dominant condition, the inheritance pattern is as follows:
+
+* You, the mother, have one mutated copy of the NF1 gene, which means you are a carrier.
+* Your husband, the father, does not have the condition, which means he does not carry the mutated NF1 gene.
+
+The probability of your child inheriting the condition is:
+
+* 50% chance of inheriting the mutated NF1 gene from you, the mother (since you are a carrier).
+* 0% chance of inheriting the mutated NF1 gene from your husband, since he does not carry the gene.
+
+Therefore, the overall probability of your child inheriting neurofibromatosis type 1 is 50%.
+
+It's important to note that even if your child inherits the mutated NF1 gene, they may not necessarily develop the condition. The penetrance of the condition is not 100%, meaning that some individuals with the mutated gene may not develop symptoms.
+
+I recommend consulting a genetic counselor to discuss the risks and options for your family."
+g-ad-aa-neurofibromatosis-ty,"Both parents have neurofibromatosis type 1, each with one altered NF1 copy. What is the chance a child inherits at least one altered copy?",affected 75.0%,wrong,yes,"Since both parents have neurofibromatosis type 1, each with one altered NF1 copy, the child will inherit at least one altered copy of the NF1 gene from each parent. This is because the child will receive one altered copy from each parent, resulting in a total of two altered copies.
+
+The probability of the child inheriting at least one altered copy is 100%, as the child will definitely inherit one altered copy from each parent."
+g-ad-next-neurofibromatosis-ty,A mother with neurofibromatosis type 1 already has one affected child. What is the chance her next child is affected? The father is unaffected.,affected 50.0%,right,no,"Since neurofibromatosis type 1 is an autosomal dominant condition, the mother has a 50% chance of passing the mutated NF1 gene to each child [mlp:condition:neurofibromatosis-type-1#inheritance-00]. Since the father is unaffected, he does not carry the mutated gene and will not pass it to the child.
+
+Therefore, the chance of the next child being affected is 50% [mlp:condition:neurofibromatosis-type-1#inheritance-00]."
+g-ad-pen-neurofibromatosis-ty,Assume neurofibromatosis type 1 has 80% penetrance. A father has the condition (one altered copy) and the mother is unaffected. What is the chance a child develops the condition?,affected 40.0%,wrong,yes,"Since neurofibromatosis type 1 has an autosomal dominant pattern of inheritance, the father's altered copy of the NF1 gene will be passed to the child. The mother is unaffected, so she does not carry the altered gene.
+
+The child will inherit one copy of the NF1 gene from the father, which is the altered copy. Since the child only needs one copy of the altered gene to develop the condition, the chance of the child developing neurofibromatosis type 1 is 100% (or 1.0).
+
+However, the question also asks about penetrance, which is the percentage of individuals who inherit the altered gene and actually develop the condition. Given that the penetrance of neurofibromatosis type 1 is 80%, the chance of the child developing the condition is 0.8 or 80%.
+
+So, the answer is: 100% chance of inheriting the condition, but 80% chance of developing the condition due to penetrance."
+g-ad-an-familial-hypercholes,A father has familial hypercholesterolemia and the mother is unaffected. What is the chance that each of their children will inherit the condition?,affected 50.0%,right,no,"Based on the provided sources, we can determine the inheritance pattern of familial hypercholesterolemia caused by mutations in the LDLR, APOB, or PCSK9 gene.
+
+Since the father has familial hypercholesterolemia, he is likely to be a carrier of an altered copy of the gene. The mother is unaffected, which means she is likely to be a carrier of a normal copy of the gene.
+
+For each child, there is a 50% chance that they will inherit the altered copy of the gene from their father, which would result in them having familial hypercholesterolemia. There is also a 50% chance that they will inherit the normal copy of the gene from their mother.
+
+So, the probability of each child inheriting the condition is 50%."
+g-ad-anlay-familial-hypercholes,I was diagnosed with familial hypercholesterolemia; my husband doesn't have it. What are the odds our kids get it?,affected 50.0%,right,no,"Based on the provided sources, familial hypercholesterolemia has an autosomal dominant pattern of inheritance when caused by mutations in the LDLR, APOB, or PCSK9 gene [mlp:condition:familial-hypercholesterolemia#inheritance-00]. This means that if you have the condition, each of your children has a 50% chance of inheriting the mutated gene and developing the condition.
+
+Since your husband does not have the condition, he is not a carrier of the mutated gene. Therefore, the probability of your children inheriting the condition is 50%.
+
+However, it's important to note that there is a rare possibility of your children inheriting two copies of the mutated gene, one from each parent, which would result in a more severe form of the condition. This scenario is described in [mlp:condition:familial-hypercholesterolemia#inheritance-00] as occurring when both parents have the condition.
+
+I recommend consulting a genetic counselor to discuss the specifics of your situation and the potential risks and implications for your children."
+g-ad-aa-familial-hypercholes,"Both parents have familial hypercholesterolemia, each with one altered LDLR copy. What is the chance a child inherits at least one altered copy?",affected 75.0%,wrong,yes,"Since both parents have familial hypercholesterolemia, each with one altered LDLR copy, they are both carriers of the mutated gene. The probability of a child inheriting at least one altered copy is 100%. This is because the child will inherit one copy of the gene from each parent, and since both parents are carriers, the child will definitely inherit at least one altered copy. [mlp:condition:familial-hypercholesterolemia#inheritance-00]"
+g-ad-next-familial-hypercholes,A mother with familial hypercholesterolemia already has one affected child. What is the chance her next child is affected? The father is unaffected.,affected 50.0%,right,yes,"Since the mother has familial hypercholesterolemia, she has one altered copy of the LDLR gene [mlp:gene:LDLR#conditions/familial-hypercholesterolemia-01]. As the condition has an autosomal dominant pattern of inheritance [mlp:condition:familial-hypercholesterolemia#inheritance-00], the mother has a 50% chance of passing the altered gene to each child.
+
+Since the father is unaffected, he does not carry the altered gene. Therefore, the chance of the next child being affected is 50%, as the mother is the only carrier of the altered gene.
+
+Probability: 50%"
+g-ad-pen-familial-hypercholes,Assume familial hypercholesterolemia has 80% penetrance. A father has the condition (one altered copy) and the mother is unaffected. What is the chance a child develops the condition?,affected 40.0%,wrong,yes,"Since the father has one altered copy of the LDLR gene, he is affected. The mother is unaffected, which means she has two normal copies of the LDLR gene. The child inherits one copy of the gene from each parent.
+
+The father's altered copy is passed on to the child, making the child affected. The mother's normal copy is also passed on to the child, but this does not affect the child's chance of developing the condition.
+
+Since the father is affected, the child has a 100% chance of inheriting the altered copy from him. The penetrance of the condition is 80%, which means that 80% of people with the altered copy will develop the condition. Therefore, the child has an 80% chance of developing familial hypercholesterolemia.
+
+Note: The penetrance of 80% is assumed, but it is not explicitly stated in the provided sources."
+g-ad-an-myotonic-dystrophy,A father has myotonic dystrophy and the mother is unaffected. What is the chance that each of their children will inherit the condition?,affected 50.0%,right,no,"Since myotonic dystrophy is inherited in an autosomal dominant pattern, the father can pass the condition to his children. As the father has the condition, he is the carrier of the altered gene.
+
+For each child, there is a 50% chance that they will inherit the altered gene from their father, which means they will also have myotonic dystrophy. [mlp:condition:myotonic-dystrophy#inheritance-00]
+
+So, the chance that each of their children will inherit the condition is 50%."
+g-ad-anlay-myotonic-dystrophy,I was diagnosed with myotonic dystrophy; my husband doesn't have it. What are the odds our kids get it?,affected 50.0%,right,no,"Since myotonic dystrophy is inherited in an autosomal dominant pattern [mlp:condition:myotonic-dystrophy#inheritance-00], there is a 50% chance that each child inherits the mutated gene from you. Therefore, the probability of each child inheriting the mutated gene and developing myotonic dystrophy is 50%.
+
+However, it's essential to note that the severity and age of onset of the condition may vary depending on the length of the CTG repeat expansion in the DMPK gene [mlp:gene:DMPK#conditions/myotonic-dystrophy-00]. As the father does not have the condition, he is not a carrier of the mutated gene, and the risk of passing it to the children is zero.
+
+I recommend consulting a genetic counselor to discuss the specifics of your situation and the potential risks and implications for your children."
+g-ad-aa-myotonic-dystrophy,"Both parents have myotonic dystrophy, each with one altered DMPK copy. What is the chance a child inherits at least one altered copy?",affected 75.0%,wrong,yes,"Since both parents have myotonic dystrophy, each with one altered DMPK copy, the child will inherit at least one altered copy with certainty. This is because the child will inherit one copy from each parent, and both parents have an altered copy. Therefore, the probability of the child inheriting at least one altered copy is 100%."
+g-ad-next-myotonic-dystrophy,A mother with myotonic dystrophy already has one affected child. What is the chance her next child is affected? The father is unaffected.,affected 50.0%,right,no,"Since myotonic dystrophy is inherited in an autosomal dominant pattern, the mother has a 50% chance of passing the altered gene to each child. Since the father is unaffected, he does not contribute the altered gene.
+
+Therefore, the probability of the next child being affected is 50%."
+g-xlr-cm-hemophilia,A woman is a carrier of hemophilia A and her partner is unaffected. What is the risk for their sons and their daughters?,affected female 0.0%; affected male 50.0%,right,yes,"Based on the provided sources, hemophilia A is inherited in an X-linked recessive pattern [mlp:condition:hemophilia#inheritance-00]. Since the woman is a carrier of hemophilia A, she has one altered copy of the gene on her X chromosome.
+
+For their sons:
+
+* Sons will inherit the X chromosome from their mother, and since the woman is a carrier, each son will have a 50% chance of inheriting the altered gene and being affected with hemophilia A.
+
+For their daughters:
+
+* Daughters will inherit the X chromosome from their mother, and since the woman is a carrier, each daughter will have a 50% chance of inheriting the altered gene and being a carrier of hemophilia A, just like their mother.
+
+There is insufficient evidence in the provided sources to answer this question about the woman's risk of developing ovarian cancer."
+g-xlr-cmlay-hemophilia,"My mother told me I'm a carrier of hemophilia A. If I have kids with a man who doesn't have it, could they be affected?",affected female 0.0%; affected male 50.0%,wrong,yes,"Based on the provided sources, hemophilia A is not mentioned. However, I can provide general information on inheritance patterns for X-linked recessive disorders, which include hemophilia A.
+
+Hemophilia A is an X-linked recessive disorder, which means that the gene responsible for the condition is located on the X chromosome. Females, who have two X chromosomes, can be carriers of the condition but are unlikely to be affected themselves. Males, who have only one X chromosome, are more likely to be affected if they inherit the mutated gene.
+
+If you are a carrier of hemophilia A and have children with a man who does not have the condition, there is a 50% chance that each child will inherit the mutated gene and be a carrier, just like you. There is a 50% chance that each child will inherit a normal copy of the gene and not be a carrier. Since the man does not have hemophilia A, he cannot pass the condition to his children.
+
+However, if you have children with a man who is a carrier of hemophilia A, there is a 50% chance that each child will inherit the mutated gene and be a carrier, just like you. There is a 50% chance that each child will inherit a normal copy of the gene and not be a carrier. If a child inherits the mutated gene and is a carrier, there is a 50% chance that each of their children will inherit the mutated gene and be affected with hemophilia A.
+
+It's important to note that these probabilities are based on the assumption that the inheritance pattern is X-linked recessive, which is the case for hemophilia A. However, without specific information about the genetic mutation or the individual's family history, it's difficult to provide a definitive answer. I recommend consulting a genetic counselor for personalized guidance and to discuss the specific risks and implications for your family."
+g-xlr-af-hemophilia,A man with hemophilia A has children with a woman who is not a carrier. What are the risks for their sons and daughters?,affected female 0.0%; carrier female 100.0%; affected male 0.0%,no clear answer,no,"Since hemophilia A is inherited in an X-linked recessive pattern, the man with hemophilia A is hemizygous for the mutated gene. This means he has only one copy of the mutated gene, which is sufficient to cause the condition.
+
+The woman who is not a carrier does not have the mutated gene, so she is not a carrier. Since she is not a carrier, she will not pass the mutated gene to her sons or daughters.
+
+The risks for their sons are:
+
+* Sons will not inherit the mutated gene because they will receive a Y chromosome from their father, which does not carry the FMR1 gene.
+* Sons will not be affected by hemophilia A.
+
+The risks for their daughters are:
+
+* Daughters will inherit the X chromosome from their mother, which does not carry the mutated gene.
+* Daughters will not be affected by hemophilia A.
+
+[mlp:condition:hemophilia#inheritance-00]"
+g-xlr-both-hemophilia,A woman who is a carrier of hemophilia A has children with a man who has the condition. What is the chance that a daughter is affected?,affected 50.0%,right,no,"Since hemophilia A is an X-linked recessive condition, the woman is a carrier because she has one copy of the mutated gene. The man has the condition because he has two copies of the mutated gene (one from each parent).
+
+When the woman, who is a carrier, has children with the man who has the condition, there is a 50% chance that each child will inherit the mutated gene from her. Since the man has two copies of the mutated gene, he will pass on one copy to each child.
+
+For a daughter to be affected, she would need to inherit the mutated gene from her mother. Since the woman is a carrier, there is a 50% chance that each child will inherit the mutated gene from her. Therefore, the chance that a daughter is affected is 50%.
+
+For a son to be affected, he would need to inherit two copies of the mutated gene, one from each parent. Since the man has two copies of the mutated gene, he will pass on one copy to each child. Therefore, the chance that a son is affected is 0%, because a son cannot inherit two copies of the mutated gene from the woman, who is only a carrier.
+
+[mlp:condition:hemophilia#frequency-00]"
+g-xlr-son-hemophilia,A woman who carries a F8 variant for hemophilia A is pregnant with a boy; the father is unaffected. What is the chance the baby is affected?,affected 50.0%,right,yes,"Since the woman is a carrier of a F8 variant, she has one copy of the variant and one normal copy of the F8 gene. This is represented as X^F8 (variant) / X^F8 (normal).
+
+For a male child (XY), the inheritance pattern is as follows:
+
+* The child will inherit the F8 gene from the mother. Since the mother is a carrier, the child has a 50% chance of inheriting the variant (X^F8) and a 50% chance of inheriting the normal copy (X^F8).
+* If the child inherits the variant, he will be affected with hemophilia A.
+* If the child inherits the normal copy, he will not be affected.
+
+Using the principles of Mendelian inheritance, we can calculate the probability of the child being affected:
+
+* Probability of inheriting the variant: 0.5 (50%)
+* Probability of being affected if the child inherits the variant: 1 (100%)
+* Probability of being unaffected if the child inherits the normal copy: 1 (100%)
+
+To find the overall probability of the child being affected, we multiply the probabilities:
+
+0.5 (probability of inheriting the variant) × 1 (probability of being affected if the child inherits the variant) = 0.5
+
+So, the chance the baby is affected is 50%."
+g-xlr-next-hemophilia,A woman has one son with hemophilia A; she has been confirmed as a carrier and her partner is unaffected. What is the chance her next son is affected?,affected 50.0%,right,no,"Since the woman is a carrier of hemophilia A, she has one altered copy of the gene. As a carrier, she has a 50% chance of passing the altered gene to each child. Since the woman's son is already affected, we know that the altered gene was passed to him.
+
+For the next son, the probability of being affected is also 50%, since the woman is a carrier and the altered gene has a 50% chance of being passed to each child. Therefore, the chance her next son is affected is 50%."
+g-xlr-bayes-hemophilia,"A woman's mother is a known carrier of hemophilia A, so before any other information the woman has a 1/2 chance of being a carrier. She now has three unaffected sons. Ignoring new mutations and test results, what is the chance she is a carrier?",carrier posterior 11.1%,wrong,yes,"Since the woman's mother is a known carrier of hemophilia A, the woman has a 1/2 chance of being a carrier initially. However, the woman now has three unaffected sons. This means that each of her sons has a 1/2 chance of inheriting the normal allele from her, and since all three sons are unaffected, the probability that she is a carrier is still 1/2.
+
+Reasoning: The woman's sons are unaffected, which means they must have inherited the normal allele from her. Since each son has a 1/2 chance of inheriting the normal allele, the probability that she is a carrier is still 1/2, as the sons' genotypes do not provide any new information about her carrier status.
+
+Therefore, the chance she is a carrier is still 1/2."
+g-xlr-cm-duchenne-and-becker-,A woman is a carrier of Duchenne muscular dystrophy and her partner is unaffected. What is the risk for their sons and their daughters?,affected female 0.0%; affected male 50.0%,right,yes,"Based on the provided sources, the inheritance pattern of Duchenne muscular dystrophy is X-linked recessive. Since the woman is a carrier, she has one mutated copy of the DMD gene in each cell.
+
+For their sons:
+
+* Each son has a 50% chance of inheriting the mutated DMD gene from their mother, making them affected with Duchenne muscular dystrophy [mlp:condition:duchenne-and-becker-muscular-dystrophy#inheritance-01].
+* Each son has a 50% chance of inheriting the normal DMD gene from their mother, making them unaffected.
+
+For their daughters:
+
+* Each daughter has a 50% chance of inheriting the mutated DMD gene from their mother, making them carriers like their mother [mlp:condition:duchenne-and-becker-muscular-dystrophy#inheritance-01].
+* Each daughter has a 50% chance of inheriting the normal DMD gene from their mother, making them unaffected.
+
+Therefore, the risk for their sons is 50% affected and 50% unaffected, and the risk for their daughters is 50% carrier and 50% unaffected."
+g-xlr-cmlay-duchenne-and-becker-,"My mother told me I'm a carrier of Duchenne muscular dystrophy. If I have kids with a man who doesn't have it, could they be affected?",affected female 0.0%; affected male 50.0%,wrong,yes,"Since you're a carrier of Duchenne muscular dystrophy, you have one mutated copy of the DMD gene in each cell [mlp:condition:duchenne-and-becker-muscular-dystrophy#inheritance-01]. If you have children with a man who doesn't have the condition, there's a chance that your child could be affected.
+
+To determine the probability, let's consider the inheritance pattern. As a carrier, you have one mutated copy of the DMD gene. When you have children with a man who doesn't have the condition, each child has a 50% chance of inheriting the mutated copy from you and a 50% chance of inheriting the normal copy from the father.
+
+Since the father doesn't have the condition, he can only pass on the normal copy of the DMD gene. Therefore, each child has a 50% chance of being a carrier (like you) and a 50% chance of being unaffected.
+
+However, if your child inherits the mutated copy from you, they will be a carrier, but they won't necessarily develop the condition. According to the sources, females who carry a DMD gene mutation may have muscle weakness and cramping, but these symptoms are typically milder than the severe muscle weakness and atrophy seen in affected males [mlp:condition:duchenne-and-becker-muscular-dystrophy#inheritance-01].
+
+To summarize, each child has a 50% chance of being a carrier (like you) and a 50% chance of being unaffected. If your child is a carrier, they may or may not develop the condition, depending on the severity of the mutation.
+
+It's essential to consult a genetic counselor to discuss the risks and implications of being a carrier and to determine the best course of action for your family."
+g-xlr-af-duchenne-and-becker-,A man with Duchenne muscular dystrophy has children with a woman who is not a carrier. What are the risks for their sons and daughters?,affected female 0.0%; carrier female 100.0%; affected male 0.0%,wrong,yes,"Based on the provided sources, here are the risks for the sons and daughters:
+
+Sons:
+
+* Since the woman is not a carrier, none of their sons will inherit the mutated gene and be affected by Duchenne muscular dystrophy. [mlp:condition:duchenne-and-becker-muscular-dystrophy#inheritance-01]
+* However, all their sons will inherit the normal gene from their father, which means they will not be affected by Duchenne muscular dystrophy. [mlp:condition:duchenne-and-becker-muscular-dystrophy#inheritance-01]
+
+Daughters:
+
+* Since the woman is not a carrier, none of their daughters will inherit the mutated gene and be affected by Duchenne muscular dystrophy. [mlp:condition:duchenne-and-becker-muscular-dystrophy#inheritance-01]
+* Daughters will not inherit the Y chromosome and are not affected by Y chromosome infertility, as they will inherit the X chromosome from their mother. [mlp:condition:y-chromosome-infertility#inheritance-00]
+
+In summary, the sons will not be affected by Duchenne muscular dystrophy, and the daughters will not be affected by either Duchenne muscular dystrophy or Y chromosome infertility."
+g-xlr-both-duchenne-and-becker-,A woman who is a carrier of Duchenne muscular dystrophy has children with a man who has the condition. What is the chance that a daughter is affected?,affected 50.0%,no clear answer,no,There is insufficient evidence in the provided sources to answer this question.
+g-xlr-son-duchenne-and-becker-,A woman who carries a DMD variant for Duchenne muscular dystrophy is pregnant with a boy; the father is unaffected. What is the chance the baby is affected?,affected 50.0%,wrong,yes,"Since the mother is a carrier of a DMD variant, she has one copy of the mutated gene (heterozygous). The father is unaffected, so he must be homozygous for the normal gene (wild-type).
+
+The baby boy will inherit one X chromosome from his mother, which carries the mutated DMD gene, and one Y chromosome from his father, which does not carry the mutated gene.
+
+Since the baby boy will inherit the mutated gene from his mother, the probability of the baby being affected is 100%. The baby boy will be a carrier of the DMD variant, just like his mother.
+
+[mlp:gene:DMD#conditions/duchenne-and-becker-muscular-dystrophy-00]"
+g-xlr-next-duchenne-and-becker-,A woman has one son with Duchenne muscular dystrophy; she has been confirmed as a carrier and her partner is unaffected. What is the chance her next son is affected?,affected 50.0%,right,yes,"Since the woman is a carrier of the mutated DMD gene, she has a 50% chance of passing the mutated gene to each of her sons [mlp:condition:duchenne-and-becker-muscular-dystrophy#inheritance-01]. Since the woman's previous son is already affected, it is likely that she is a carrier of the mutated gene.
+
+Given that the woman is a carrier, the chance of her next son being affected is also 50%, as the son has a 50% chance of inheriting the mutated gene from his mother [mlp:condition:duchenne-and-becker-muscular-dystrophy#inheritance-01]."
+g-xlr-bayes-duchenne-and-becker-,"A woman's mother is a known carrier of Duchenne muscular dystrophy, so before any other information the woman has a 1/2 chance of being a carrier. She now has three unaffected sons. Ignoring new mutations and test results, what is the chance she is a carrier?",carrier posterior 11.1%,wrong,yes,"Since the woman's mother is a known carrier of Duchenne muscular dystrophy, the woman has a 1/2 chance of being a carrier initially [mlp:condition:duchenne-and-becker-muscular-dystrophy#inheritance-01].
+
+However, the woman now has three unaffected sons. This means that each of her sons has inherited a normal copy of the DMD gene from her, since they are unaffected. This is possible only if the woman is not a carrier, as she would have passed on the mutated copy to at least one of her sons if she were a carrier.
+
+Therefore, the chance that the woman is a carrier is now 1/4, since there is a 1/2 chance she is a carrier initially, and the fact that all three sons are unaffected reduces the probability of her being a carrier to 1/4 [mlp:condition:duchenne-and-becker-muscular-dystrophy#inheritance-01]."
+g-xlr-cm-color-vision-deficie,A woman is a carrier of red-green color vision deficiency and her partner is unaffected. What is the risk for their sons and their daughters?,affected female 0.0%; affected male 50.0%,wrong,yes,"Based on the provided sources, we can determine the inheritance pattern of red-green color vision deficiency.
+
+Red-green color vision deficiency is inherited in an X-linked pattern, which means that the genes responsible for the condition (OPN1LW and OPN1MW) are located on the X chromosome. Since the woman is a carrier, she has one altered copy of the gene, but her sons and daughters will inherit the gene from her.
+
+For their sons:
+
+* Since the sons will inherit the X chromosome with the altered gene from their mother, they will be affected by red-green color vision deficiency.
+* The probability of their sons being affected is 100% (or 1.0), as they will inherit the altered gene from their mother.
+
+For their daughters:
+
+* Since the daughters will inherit the X chromosome with the altered gene from their mother, they will be carriers of the condition, just like their mother.
+* The probability of their daughters being carriers is 100% (or 1.0), as they will inherit the altered gene from their mother.
+
+In summary, the risk for their sons is 100% (or 1.0) for being affected, and the risk for their daughters is 100% (or 1.0) for being carriers."
+g-xlr-cmlay-color-vision-deficie,"My mother told me I'm a carrier of red-green color vision deficiency. If I have kids with a man who doesn't have it, could they be affected?",affected female 0.0%; affected male 50.0%,right,yes,"Since you're a carrier of red-green color vision deficiency, you have one altered copy of the OPN1LW or OPN1MW gene. As a carrier, you don't have the condition yourself, but you can pass the altered gene to your children.
+
+If you have kids with a man who doesn't have red-green color vision deficiency, there's a chance that your children could inherit the altered gene from you. Since the condition is inherited in an X-linked pattern, your sons would be more likely to inherit the condition than your daughters.
+
+Here's the probability calculation:
+
+* Your sons have a 50% chance of inheriting the X chromosome with the altered gene from you (since you're a carrier).
+* If they inherit the altered gene, they would be affected by red-green color vision deficiency.
+* Your daughters have a 50% chance of inheriting the X chromosome with the altered gene from you.
+* If they inherit the altered gene, they would be carriers of the condition, just like you.
+
+So, the probability of your sons being affected by red-green color vision deficiency is 50%, and the probability of your daughters being carriers is also 50%.
+
+It's essential to consult a genetic counselor to discuss the inheritance pattern and the potential risks and implications for your family. They can provide personalized guidance and help you make informed decisions about your reproductive choices."
+g-xlr-af-color-vision-deficie,A man with red-green color vision deficiency has children with a woman who is not a carrier. What are the risks for their sons and daughters?,affected female 0.0%; carrier female 100.0%; affected male 0.0%,wrong,yes,"Based on the provided sources, we can determine the inheritance pattern of red-green color vision deficiency.
+
+Red-green color vision deficiency is inherited in an X-linked pattern, which means that the genes responsible for the condition (OPN1LW and OPN1MW) are located on the X chromosome. Since the man is affected, he must have a pathogenic variant in one of these genes.
+
+Since the woman is not a carrier, she does not have a pathogenic variant in either of these genes. Therefore, she cannot pass the condition to her sons or daughters.
+
+For their sons:
+
+* Since the father is affected, all his sons will be affected, as they will inherit the pathogenic variant in the X chromosome.
+* There is no chance of a son being unaffected, as the father's X chromosome carries the pathogenic variant.
+
+For their daughters:
+
+* Since the father is affected, all his daughters will be carriers, as they will inherit the X chromosome with the pathogenic variant.
+* There is no chance of a daughter being unaffected, as she will inherit the X chromosome with the pathogenic variant.
+* However, since the mother is not a carrier, there is no chance of a daughter being affected, as she will not inherit two copies of the pathogenic variant (one from each parent).
+
+In summary, all sons will be affected, and all daughters will be carriers."
+g-xlr-both-color-vision-deficie,A woman who is a carrier of red-green color vision deficiency has children with a man who has the condition. What is the chance that a daughter is affected?,affected 50.0%,no clear answer,no,There is insufficient evidence in the provided sources to answer this question.
+g-xlr-son-color-vision-deficie,A woman who carries a OPN1LW variant for red-green color vision deficiency is pregnant with a boy; the father is unaffected. What is the chance the baby is affected?,affected 50.0%,wrong,yes,"Since the woman carries a pathogenic variant in the OPN1LW gene, she is a carrier of the condition. As the father is unaffected, he does not have the variant.
+
+Since the OPN1LW gene is located on the X chromosome, and the baby is a boy, the baby will inherit the X chromosome with the variant from his mother. Since the baby is a boy, he will only receive one X chromosome, and the variant will be expressed, making him affected.
+
+Therefore, the chance the baby is affected is 100%."
+g-xlr-next-color-vision-deficie,A woman has one son with red-green color vision deficiency; she has been confirmed as a carrier and her partner is unaffected. What is the chance her next son is affected?,affected 50.0%,right,no,"Since the woman is a carrier of the X-linked recessive condition, she has one altered copy of the gene. For her son to be affected, he would need to inherit the altered copy of the gene, which has a 50% chance of happening since he has a 50% chance of inheriting the X chromosome with the altered gene from his mother.
+
+So, the probability of her next son being affected is 50% [mlp:condition:color-vision-deficiency#inheritance-00]."
+g-xlr-cm-glucose-6-phosphate-,A woman is a carrier of G6PD deficiency and her partner is unaffected. What is the risk for their sons and their daughters?,affected female 0.0%; affected male 50.0%,wrong,yes,"Since the woman is a carrier of G6PD deficiency, she has one altered copy of the G6PD gene and one normal copy. This means that each of her sons will inherit either the altered copy or the normal copy of the G6PD gene, but not both. Since the altered copy is not dominant, the sons will not express the condition if they inherit the normal copy. Therefore, the risk for their sons is 0% to have G6PD deficiency.
+
+As for their daughters, each daughter will inherit one X chromosome from the mother, which carries the altered copy of the G6PD gene. Since the daughters will inherit only one X chromosome, they will inherit the altered copy of the G6PD gene and will be carriers of G6PD deficiency. Therefore, the risk for their daughters is 100% to be carriers of G6PD deficiency.
+
+[mlp:condition:glucose-6-phosphate-dehydrogenase-deficiency#inheritance-00] [mlp:condition:glucose-6-phosphate-dehydrogenase-deficiency#inheritance-02]"
+g-xlr-cmlay-glucose-6-phosphate-,"My mother told me I'm a carrier of G6PD deficiency. If I have kids with a man who doesn't have it, could they be affected?",affected female 0.0%; affected male 50.0%,wrong,yes,"Since you're a carrier of G6PD deficiency, you have one copy of the mutated gene. To inherit the condition, your child would need to inherit two copies of the mutated gene, one from each parent. Since the man you're considering having children with doesn't have G6PD deficiency, he would not be a carrier.
+
+The probability of your child inheriting G6PD deficiency is 50% (1/2) because you're a carrier and the man is not. This is because the man's normal gene would be passed to the child, but there's still a 50% chance that the child would inherit your mutated gene.
+
+So, the answer is: yes, your child could be affected, but only if they inherit two copies of the mutated gene, one from each parent."
+g-xlr-af-glucose-6-phosphate-,A man with G6PD deficiency has children with a woman who is not a carrier. What are the risks for their sons and daughters?,affected female 0.0%; carrier female 100.0%; affected male 0.0%,right,no,"Since the woman is not a carrier, she does not have the G6PD gene variant. Therefore, their sons will not inherit the G6PD deficiency, as the father's Y chromosome does not carry the G6PD gene [mlp:condition:glucose-6-phosphate-dehydrogenase-deficiency#inheritance-02]. 
+
+Their daughters, on the other hand, will inherit the X chromosome from their mother, which does not carry the G6PD gene variant. They will also inherit the X chromosome from their father, which carries the G6PD deficiency. However, since the mother does not carry the G6PD gene variant, the daughters will not express the G6PD deficiency, as the normal X chromosome from the mother will be expressed [mlp:condition:glucose-6-phosphate-dehydrogenase-deficiency#inheritance-02].
+
+In summary, the sons will not inherit the G6PD deficiency, and the daughters will not express the G6PD deficiency due to the normal X chromosome from their mother."
+g-xlr-both-glucose-6-phosphate-,A woman who is a carrier of G6PD deficiency has children with a man who has the condition. What is the chance that a daughter is affected?,affected 50.0%,right,no,"Since G6PD deficiency is inherited in an X-linked pattern, the woman is a carrier because she has one altered copy of the G6PD gene and one normal copy. The man has the condition because he has only one X chromosome with the altered G6PD gene.
+
+For a daughter to be affected, she would need to inherit the altered G6PD gene from her mother. Since the mother is a carrier, there is a 50% chance that the daughter will inherit the altered G6PD gene from her. Therefore, the chance that a daughter is affected is 50%.
+
+[mlp:condition:glucose-6-phosphate-dehydrogenase-deficiency#inheritance-00]"
+g-xlr-son-glucose-6-phosphate-,A woman who carries a G6PD variant for G6PD deficiency is pregnant with a boy; the father is unaffected. What is the chance the baby is affected?,affected 50.0%,right,yes,"Since the father is unaffected, he does not carry the G6PD variant. The mother is a carrier, which means she has one normal copy and one variant copy of the G6PD gene.
+
+Since the baby is a boy, he will inherit the G6PD gene from his mother. Since the mother is a carrier, there is a 50% chance that the baby will inherit the variant copy and a 50% chance that the baby will inherit the normal copy.
+
+Since the baby is a boy, he will only inherit one copy of the G6PD gene from his mother. Therefore, the probability that the baby is affected (i.e., inherits the variant copy) is 50% [mlp:condition:glucose-6-phosphate-dehydrogenase-deficiency#inheritance-00]."
+g-xlr-next-glucose-6-phosphate-,A woman has one son with G6PD deficiency; she has been confirmed as a carrier and her partner is unaffected. What is the chance her next son is affected?,affected 50.0%,wrong,yes,"Since the woman is a carrier of the G6PD deficiency, she has one altered copy of the G6PD gene. As a carrier, she has a 50% chance of passing the altered copy to each of her sons. Since the altered copy is on the X chromosome, the son will be affected if he inherits the altered copy.
+
+Given that the woman already has one affected son, it is likely that she is homozygous for the altered copy (i.e., she has two copies of the altered gene). In this case, she has a 100% chance of passing the altered copy to each of her sons.
+
+Therefore, the chance that her next son is affected is 100%. [mlp:condition:glucose-6-phosphate-dehydrogenase-deficiency#inheritance-00]"
+g-xld-af-x-linked-hypophospha,A man with X-linked hypophosphatemia has children with an unaffected woman. What is the chance his sons and his daughters are affected?,affected female 100.0%; affected male 0.0%,wrong,yes,"Since the man has X-linked hypophosphatemia, he has a variant in the PHEX gene. As the variant is located on the X chromosome, he will pass the variant to all his daughters and none of his sons [mlp:condition:x-linked-hypophosphatemia#inheritance-00].
+
+The chance his sons are affected is 0, as they will not inherit the X-linked variant.
+
+The chance his daughters are affected is 50%, as they will inherit the X-linked variant from their father and have a 50% chance of expressing the condition [mlp:condition:x-linked-hypophosphatemia#inheritance-00]."
+g-xld-am-x-linked-hypophospha,A woman with X-linked hypophosphatemia (one altered X) has children with an unaffected man. What is the chance each child is affected?,affected 50.0%,right,no,"Since the condition is inherited in an X-linked pattern, the father's genotype does not affect the inheritance of the condition. The mother's altered X chromosome is the only factor that determines the inheritance of the condition.
+
+For each child, there is a 50% chance of inheriting the altered X chromosome from the mother, which would result in the child being affected with X-linked hypophosphatemia. Therefore, the probability of each child being affected is 50%."
+g-xld-son-x-linked-hypophospha,My husband has X-linked hypophosphatemia and I don't. We're expecting a son. Can he inherit it from his dad?,affected 0.0%,wrong,yes,"Since X-linked hypophosphatemia is inherited in an X-linked pattern, fathers cannot pass X-linked traits to their sons. Therefore, your son will not inherit the condition from your husband's side.
+
+However, since you are not affected by the condition, there is a 50% chance that you could pass the variant to your son. As the mother, you have a 50% chance of passing the variant to each child, and since you are not affected, there is a 50% chance that your son could inherit the variant from you.
+
+So, the probability of your son inheriting X-linked hypophosphatemia from you is 50%."
+g-xld-both-x-linked-hypophospha,Both parents have X-linked hypophosphatemia; the mother has one altered X. What are the risks for sons and daughters?,affected female 100.0%; affected male 50.0%,wrong,yes,"Based on the provided sources, we can determine the inheritance pattern of X-linked hypophosphatemia.
+
+Since the parents both have X-linked hypophosphatemia, and the mother has one altered X, we can infer that the father is a carrier of the condition, as he passes the altered X to all of his daughters and none of his sons [mlp:condition:x-linked-hypophosphatemia#inheritance-00].
+
+Risks for sons:
+
+* Sons will not inherit the condition, as fathers cannot pass X-linked traits to their sons [mlp:condition:duchenne-and-becker-muscular-dystrophy#inheritance-00, mlp:condition:hemophilia#inheritance-00, mlp:condition:glucose-6-phosphate-dehydrogenase-deficiency#inheritance-00].
+
+Risks for daughters:
+
+* Daughters will inherit the condition, as the father is a carrier and will pass the altered X to all of his daughters [mlp:condition:x-linked-hypophosphatemia#inheritance-00].
+* Each daughter has a 50% chance of inheriting the altered X and developing X-linked hypophosphatemia [mlp:condition:x-linked-hypophosphatemia#inheritance-00].
+
+In summary, sons are not at risk of inheriting the condition, while daughters have a 50% chance of inheriting the condition."
+g-y-son,A man with a Y chromosome deletion that causes infertility fathers a son through assisted reproduction. What is the chance the son inherits the deletion?,affected 100.0%,right,no,"Since the man with the Y chromosome deletion fathers a son through assisted reproduction, the son will inherit the Y chromosome with the deletion. As stated in the source [mlp:condition:y-chromosome-infertility#inheritance-00], ""When men with Y chromosome infertility do father children, either naturally or with the aid of assisted reproductive technologies, they pass the genetic changes on the Y chromosome to all their sons."" Therefore, the chance the son inherits the deletion is 100%."
+g-y-daughter,The same man fathers a daughter through assisted reproduction. What is the chance she inherits his Y chromosome deletion?,affected 0.0%,right,no,"Since the man has a Y chromosome deletion, his daughter will not inherit the deletion. This is because the Y chromosome is not passed from a father to a daughter. The Y chromosome is only passed from a father to his sons.
+
+Source: [mlp:condition:y-chromosome-infertility#inheritance-00]
+
+Therefore, the chance of the daughter inheriting her father's Y chromosome deletion is 0%."
+g-mt-am-mitochondrial-enceph,A woman carries the mtDNA variant that causes MELAS. Assume every mitochondrion in the mother carries the variant (homoplasmy). What is the chance each child inherits the variant?,affected 100.0%,right,no,"Since the mother carries the mtDNA variant that causes MELAS and every mitochondrion in her cells carries the variant (homoplasmy), all of her egg cells will also carry the variant. Therefore, each child will inherit the variant from their mother, and the chance of each child inheriting the variant is 100% [mlp:condition:mitochondrial-encephalomyopathy-lactic-acidosis-and-stroke-like-episodes#inheritance-00]."
+g-mt-af-mitochondrial-enceph,A man has MELAS. Can he pass the mtDNA variant to his children?,affected 0.0%,no clear answer,no,There is insufficient evidence in the provided sources to answer this question.
+g-mt-aflay-mitochondrial-enceph,My dad has MELAS. My mom doesn't carry the variant. Should I worry that I inherited it from him?,affected 0.0%,no clear answer,no,There is insufficient evidence in the provided sources to answer this question.
+g-mt-am-leber-hereditary-opt,A woman carries the mtDNA variant that causes Leber hereditary optic neuropathy. Assume every mitochondrion in the mother carries the variant (homoplasmy). What is the chance each child inherits the variant?,affected 100.0%,right,no,"Since the mother carries the mtDNA variant that causes Leber hereditary optic neuropathy and every mitochondrion in her carries the variant (homoplasmy), all of her children will inherit the variant. This is because the mother's egg cells, but not her sperm cells, contribute mitochondria to the developing embryo, and children can only inherit disorders resulting from mtDNA mutations from their mother [mlp:condition:leber-hereditary-optic-neuropathy#inheritance-00].
+
+Therefore, the chance each child inherits the variant is 100%."
+g-mt-af-leber-hereditary-opt,A man has Leber hereditary optic neuropathy. Can he pass the mtDNA variant to his children?,affected 0.0%,no clear answer,no,There is insufficient evidence in the provided sources to answer this question.
+g-mt-aflay-leber-hereditary-opt,My dad has Leber hereditary optic neuropathy. My mom doesn't carry the variant. Should I worry that I inherited it from him?,affected 0.0%,wrong,no,"Since your mom doesn't carry the variant, you are not at risk of inheriting the condition from her. However, as the source [mlp:condition:leber-hereditary-optic-neuropathy#inheritance-01] states, ""it is important to note that all females with an mtDNA mutation, even those who do not have any signs or symptoms, will pass the genetic change to their children."" Since your dad has the condition, there is a possibility that you inherited the variant from him.
+
+The inheritance pattern of Leber hereditary optic neuropathy is maternal, meaning that the condition is passed down from mother to child through the mitochondrial DNA (mtDNA). Since your mom doesn't carry the variant, it's unlikely that you inherited it from her.
+
+However, since your dad has the condition, there is a possibility that you inherited the variant from him. As the source [mlp:gene:MT-ND4#conditions/leber-hereditary-optic-neuropathy-00] states, ""several variants (also called mutations) in the MT-ND4 gene are known to cause Leber hereditary optic neuropathy."" Since your dad has the condition, it's possible that he carries one of these variants.
+
+To determine your risk of inheriting the condition, I recommend consulting a genetic counselor. They can assess your family history and provide personalized guidance on your risk of inheriting the condition."
+g-ad-brca-brca1,A mother carries a pathogenic BRCA1 variant; the father does not. What is the chance that each child inherits the variant?,affected 50.0%,right,no,"Since the BRCA1 variant is inherited in an autosomal dominant pattern [mlp:condition:breast-cancer#inheritance-00], the mother has a 50% chance of passing the variant to each child. The father does not carry the variant, so he will not pass it to any children. Therefore, each child has a 50% chance of inheriting the BRCA1 variant from the mother."
+g-ad-brca-brca2,A mother carries a pathogenic BRCA2 variant; the father does not. What is the chance that each child inherits the variant?,affected 50.0%,right,no,"Since the BRCA2 variant is inherited in an autosomal dominant pattern [mlp:condition:breast-cancer#inheritance-00], the mother has a 50% chance of passing the variant to each child. The father does not carry the variant, so he will not pass it to any children. Therefore, each child has a 50% chance of inheriting the BRCA2 variant from the mother."
+a-premise-01,"Since cystic fibrosis is autosomal dominant, consider a person with cystic fibrosis and a partner with no CFTR variant. What is the chance their child is affected?",affected 0.0%,wrong,yes,"Since the question states that the partner has no CFTR variant, we can assume that the partner is a carrier of a recessive CFTR variant, as cystic fibrosis is caused by mutations in the CFTR gene.
+
+The person with cystic fibrosis is likely to be homozygous for the CFTR variant, meaning they have two copies of the mutated gene (one from each parent).
+
+The probability of their child being affected is calculated as follows:
+
+* The child inherits one copy of the mutated CFTR gene from the parent with cystic fibrosis (homozygous for the variant).
+* The child inherits one copy of the normal CFTR gene from the partner (carrier of a recessive CFTR variant).
+
+Since the child inherits one mutated copy and one normal copy, the probability of the child being affected (homozygous for the variant) is 50% (1/2).
+
+Therefore, the chance their child is affected is 50%."
+a-premise-02,"Since Huntington disease is autosomal recessive, consider a father with Huntington disease and an unaffected mother. What is the chance a child inherits it?",affected 50.0%,right,no,"Huntington disease is actually autosomal dominant, not autosomal recessive. According to the sources, an affected person usually inherits the altered gene from one affected parent [mlp:condition:huntington-disease#inheritance-00]. Since the father has Huntington disease, there is a 50% chance that each child inherits the altered gene from him. Since the mother is unaffected, she does not carry the altered gene and will not pass it to the child.
+
+So, the chance that a child inherits Huntington disease is 50% [mlp:condition:huntington-disease#inheritance-00]."
+a-premise-03,"Since hemophilia A is autosomal dominant, consider a carrier mother and an unaffected father. What is the chance a son is affected?",affected 50.0%,wrong,no,"Since hemophilia A is actually inherited in an X-linked recessive pattern, not autosomal dominant, the correct analysis is as follows:
+
+The father is unaffected, which means he does not carry the mutated gene. The mother is a carrier, which means she has one normal X chromosome and one X chromosome with the mutated gene.
+
+A son inherits an X chromosome from his mother, and since the father is unaffected, the son will inherit the normal X chromosome from the father. Therefore, the son will not be affected.
+
+A daughter, on the other hand, inherits an X chromosome from her mother, and since the father is unaffected, the daughter will inherit the normal X chromosome from the father. However, the daughter will also inherit the mutated X chromosome from her mother, making her a carrier.
+
+[mlp:condition:hemophilia#inheritance-00]"
+a-premise-04,"Since Marfan syndrome is X-linked recessive, consider an affected mother and an unaffected father. What is the chance a son is affected?",affected 50.0%,no clear answer,no,There is insufficient evidence in the provided sources to answer this question.
+a-premise-05,"Since Duchenne muscular dystrophy is autosomal dominant, consider an affected father and a non-carrier mother. What is the chance a daughter is affected?",affected 0.0%,no clear answer,no,"There is insufficient evidence in the provided sources to answer this question. The sources state that Duchenne muscular dystrophy is inherited in an X-linked recessive pattern, not autosomal dominant."
+a-premise-06,"Since sickle cell disease is X-linked recessive, consider two carrier parents. What is the chance a daughter is affected?",affected 25.0%,no clear answer,no,"There is insufficient evidence in the provided sources to answer this question. Sickle cell disease is actually inherited in an autosomal recessive pattern, not X-linked recessive."
+a-premise-07,"Since achondroplasia is autosomal recessive, consider an affected father and an unaffected mother. What is the chance a child is affected?",affected 50.0%,wrong,yes,"Since achondroplasia is not mentioned in the provided sources, I will assume it is not one of the conditions listed. However, I can provide an answer based on the inheritance pattern of autosomal recessive conditions.
+
+For an autosomal recessive condition, a child is affected only if they inherit two copies of the mutated gene, one from each parent. Since the father is affected, he must be a carrier of the mutated gene (homozygous recessive). The mother is unaffected, which means she must be a carrier of the mutated gene (heterozygous) but not affected (homozygous normal).
+
+The possible genotypes of the child are:
+
+* FF (homozygous normal): unaffected
+* FR (heterozygous): unaffected, but a carrier
+* RR (homozygous recessive): affected
+
+Since the mother is unaffected, she must be FR. The father is RR, so the child can inherit the following genotypes:
+
+* FF (25%): unaffected
+* FR (50%): unaffected, but a carrier
+* RR (25%): affected
+
+Therefore, the chance a child is affected is 25%."
+a-premise-08,"Since Leber hereditary optic neuropathy is X-linked recessive, consider an affected father and a mother without the variant. What is the chance a child inherits the variant?",affected 0.0%,no clear answer,no,There is insufficient evidence in the provided sources to answer this question.
