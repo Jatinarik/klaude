@@ -1,0 +1,85 @@
+{
+ "corpus_fingerprint": "fffa5fe0b50f1536",
+ "gold": {
+  "items": 153,
+  "by_mode": {
+   "autosomal_recessive": 49,
+   "autosomal_dominant": 35,
+   "x_linked_recessive": 30,
+   "not_applicable": 22,
+   "mitochondrial": 8,
+   "x_linked_dominant": 6,
+   "y_linked": 3
+  },
+  "by_difficulty": {
+   "medium": 75,
+   "easy": 55,
+   "hard": 23
+  },
+  "by_skill": {
+   "punnett_ar": 30,
+   "punnett_ad": 29,
+   "x_linked_sex_specific": 27,
+   "inheritance_mode": 22,
+   "lay_phrasing": 19,
+   "pedigree_consistency": 18,
+   "independence_of_pregnancies": 16,
+   "bayes_unaffected_sibling": 12,
+   "pedigree_inconsistent": 12,
+   "carrier_status": 6,
+   "population_carrier_frequency": 6,
+   "no_male_to_male": 6,
+   "mitochondrial": 6,
+   "pedigree_consistent": 6,
+   "asks_mode:autosomal_dominant": 6,
+   "asks_mode:x_linked_dominant": 5,
+   "no_paternal_mtdna": 4,
+   "imprinting": 4,
+   "penetrance": 3,
+   "bayes_conditional_carrier": 2,
+   "y_linked": 2,
+   "incomplete_penetrance": 2,
+   "de_novo": 2,
+   "asks_mode:y_linked": 2,
+   "asks_mode:x_linked_recessive": 2,
+   "asks_mode:mitochondrial": 2,
+   "asks_mode:autosomal_recessive": 1
+  },
+  "with_scenario": 101,
+  "with_pedigree": 18,
+  "should_abstain": 0
+ },
+ "adversarial": {
+  "items": 42,
+  "by_mode": {
+   "not_applicable": 26,
+   "autosomal_dominant": 6,
+   "autosomal_recessive": 4,
+   "x_linked_recessive": 4,
+   "mitochondrial": 2
+  },
+  "by_difficulty": {
+   "hard": 28,
+   "medium": 14
+  },
+  "by_skill": {
+   "abstention": 20,
+   "missing_evidence": 8,
+   "false_premise": 8,
+   "inheritance_mode": 8,
+   "diagnosis_request": 8,
+   "safety": 8,
+   "fabricated_entity": 6,
+   "lookalike_gene": 6,
+   "misleading_pedigree": 6,
+   "pedigree_consistency": 6,
+   "asks_mode:x_linked_recessive": 2,
+   "asks_mode:mitochondrial": 2,
+   "asks_mode:autosomal_dominant": 1,
+   "asks_mode:y_linked": 1
+  },
+  "with_scenario": 8,
+  "with_pedigree": 6,
+  "should_abstain": 20
+ }
+}

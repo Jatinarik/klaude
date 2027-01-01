@@ -1,0 +1,20 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+dist/
+data/runs/
+data/raw/
+*.sqlite
+*.db
+.env
+.secrets/
+
+# Private meeting prep
+meeting/
+
+# Generated output and caches (rebuild with the klaude CLI)
+data/llm_cache/
+data/reports/
+data/dashboard.html
